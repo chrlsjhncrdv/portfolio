@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Flora · Charls John Cordova</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Flora: Identifies medicinal plants from a scanned leaf and shows their uses, conservation status, and a 3D model.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2315803D'/%3E%3Ctext x='16' y='20.5' text-anchor='middle' font-family='Arial,Helvetica,sans-serif' font-size='11.5' font-weight='800' letter-spacing='-.3' fill='%23fff'%3ECJC%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="CJ Cordova">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Charls John Cordova, home">
+      <span class="brand-mark" aria-hidden="true">CJC</span>
+      Charls John Cordova
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" id="menu-btn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      Menu
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="work.html" aria-current="page">Work</a>
+      <a href="credentials.html">Credentials</a>
+      <a href="about.html">About</a>
+      <a class="btn btn-primary" href="contact.html">Contact me</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="proj-head has-art">
+    <div class="wrap">
+      <div class="proj-top">
+        <a class="back-link" href="work.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m0 0 6 6m-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> All projects</a>
+        <button class="share-btn" type="button" data-share-title="Flora" data-share-text="Flora: Identifies medicinal plants from a scanned leaf and shows their uses, conservation status, and a 3D model." hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 15V4m0 0L8 8m4-4 4 4M5 13v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg> Share</button>
+      </div>
+      <div class="proj-intro">
+        <div class="proj-tags"><span>Capstone project</span><span>Machine learning</span><span>3D</span><span>AR</span></div>
+        <h1>Flora</h1><p class="proj-acronym">FLORA: Folk Lore &amp; Organic Remedies Archive</p>
+        <div class="proj-research"><span class="mini-label">Research title</span><p class="proj-sub">A Machine Learning Mobile Application for Identifying Medicinal Plant Species and Their Conservation Status in the Partido District, Bicol Region</p></div>
+        <p class="proj-summary">Scan a leaf and Flora tells you which medicinal plant it is, how it is used, and its conservation status, with a 3D model you can view in AR. I designed and built the whole system: the mobile app, the admin desktop app, the detection model, and the 3D plant models.</p>
+        <ul class="proj-stats n4" aria-label="Highlights"><li><b>2<sup>nd</sup></b><span>Best Poster, RESILIENT FUTURES 2026</span></li><li><b>10</b><span>medicinal plants it identifies</span></li><li><b>4.76</b><span>out of 5 from 66 student evaluators</span></li><li><b>0.983</b><span>mAP50 detection score</span></li></ul>
+      <div class="proj-links"><a class="btn btn-primary" href="https://github.com/charlsjohncordova/flora-app/releases/latest/download/Flora.apk" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v11m0 0 5-5m-5 5-5-5M5 20h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Download the APK</a><a class="btn btn-ghost" href="https://www.facebook.com/share/19wvVvNucs/" target="_blank" rel="noopener">Follow Flora on Facebook <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <p class="dl-note">Android only · downloads from GitHub Releases</p>
+      </div>
+      <div class="proj-art with-desk" role="img" aria-label="Flora's admin desktop app, with the mobile app's AR and result screens in front">
+        <div class="ha-desk"><img src="assets/img/flora/admin/02-dashboard-hero.webp" alt="" width="1200" height="638" fetchpriority="high"></div><div class="ha-phone p1"><img src="assets/img/flora/07-ar.webp" alt="" width="720" height="1449"></div><div class="ha-phone p2"><img src="assets/img/flora/04-result.webp" alt="" width="720" height="1449"></div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="subnav" aria-label="On this page">
+    <div class="wrap">
+      <span class="subnav-label">On this page</span>
+      <div class="subnav-links" id="subnav-links">
+        <a href="#overview">Overview</a>
+        <a href="#parts">Parts</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#plants">Plants</a>
+        <a href="#models3d">3D models</a>
+        <a href="#model">Model scores</a>
+        <a href="#build">How it was built</a>
+        <a href="#testing">Testing</a>
+        <a href="#recognition">Recognition</a>
+        <a href="#next">What's next</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="section tight proj-body">
+    <div class="wrap">
+      <aside class="proj-aside" aria-label="Project overview">
+        <div class="overview">
+          <span class="tag">Overview</span>
+          <dl class="facts">
+          <div class="fact wide"><dt>Role</dt><dd>Sole developer and UI/UX designer</dd></div>
+          <div class="fact wide"><dt>Team</dt><dd>Lubi-Lubi Crew<ul class="team-list"><li><b>Charls John C. Cordova</b><span>Developer and UI/UX designer</span></li><li><b>Jose Greg Dojelo</b><span>Research paper</span></li><li><b>Earl Francis Puerta Salvo</b><span>Data lead</span></li><li><b>Melchizedek Palmes Zamudio</b><span>Documentation lead</span></li></ul></dd></div>
+          <div class="fact"><dt>Adviser</dt><dd>Charles Jamer</dd></div>
+          <div class="fact"><dt>Timeline</dt><dd>August – November 2026</dd></div>
+          <div class="fact wide"><dt>Parts</dt><dd>Mobile app (Android) and admin desktop app</dd></div>
+          <div class="fact wide"><dt>Status</dt><dd>Completed and defended</dd></div>
+          </dl>
+          <div class="chips"><span class="chip green">Flutter</span><span class="chip green">Dart</span><span class="chip green">Kotlin</span><span class="chip green">YOLO26</span><span class="chip green">TensorFlow Lite</span><span class="chip green">Supabase</span><span class="chip green">ARCore</span><span class="chip green">SceneView</span><span class="chip green">Blender (Python)</span><span class="chip green">Figma</span></div>
+        </div>
+        <div class="get-app">
+          <span class="tag">Get the app</span>
+          <img src="assets/img/flora-download-qr.png" alt="QR code to download Flora for Android" width="480" height="480" loading="lazy">
+          <p>Scan with your Android phone, or download the APK directly.</p>
+          <a class="btn btn-primary" href="https://github.com/charlsjohncordova/flora-app/releases/latest/download/Flora.apk" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v11m0 0 5-5m-5 5-5-5M5 20h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Download APK</a>
+          <small>From GitHub Releases · always the latest version</small>
+        </div>
+      </aside>
+      <div class="proj-content">
+        <section class="proj-section" id="overview" aria-labelledby="overview-h">
+          <h2 id="overview-h">What Flora does</h2>
+          <p>In the Partido District, medicinal plants are still part of everyday healing, much of it passed down through albularyo (folk healer) practice. Flora makes that knowledge easier to reach. Point the camera at a leaf, and the app identifies the plant, explains its medicinal uses, and shows whether it is protected.</p>
+          <p>The plant information is validated against a 2020 journal paper on albularyo folk healing in the area, and conservation status follows DENR DAO 2026-20.</p>
+        </section>
+        <section class="proj-section" id="parts" aria-labelledby="parts-h">
+          <h2 id="parts-h">Parts of the system</h2>
+          <div class="parts-tabs">
+            <div class="tablist" role="tablist" aria-label="Parts of Flora"><button type="button" role="tab" class="ptab" id="tab-mobile" aria-controls="mobile" aria-selected="true" tabindex="0"><b>Mobile app</b><small>Android</small></button><button type="button" role="tab" class="ptab" id="tab-admin" aria-controls="admin" aria-selected="false" tabindex="-1"><b>Admin desktop app</b><small>Desktop</small></button></div>
+          <div class="ppanel" role="tabpanel" id="mobile" aria-labelledby="tab-mobile">
+            <div class="ppanel-head">
+              <span class="tag">For students, researchers, and anyone curious about medicinal plants</span>
+              <p>The app people use in the field. Point the camera at a leaf, and Flora detects the plant on the phone itself, then opens its page with medicinal uses, the parts used, conservation status, and a 3D model.</p>
+            </div>
+            <ul class="feat-list"><li><b>Leaf scanning</b><span>An on-device object detection model (TensorFlow Lite) finds and names the plant in the camera view.</span></li><li><b>Plant information</b><span>Traditional medicinal uses, the illnesses each plant treats, and the parts used.</span></li><li><b>Conservation status</b><span>Six status categories based on DENR DAO 2026-20.</span></li><li><b>3D plant models</b><span>Rotate each plant and tap a part like Leaves or Roots to zoom the camera to it.</span></li><li><b>AR view</b><span>Place the plant's 3D model on the floor through the camera, then take a photo or record a video.</span></li><li><b>Automatic updates</b><span>New plant data syncs from Supabase, and a new detection model downloads the next time the camera opens.</span></li></ul>
+            <div class="ppanel-row"><span class="mini-label">Built with</span><div class="chips"><span class="chip green">Flutter</span><span class="chip green">Dart</span><span class="chip green">TensorFlow Lite</span><span class="chip green">Supabase</span><span class="chip green">model_viewer_plus</span><span class="chip green">Kotlin</span><span class="chip green">ARCore</span><span class="chip green">SceneView</span></div></div>
+            <div class="ppanel-row"><span class="mini-label">Screens</span><span class="hint"><span class="h-mouse">8 screens · select one to enlarge</span><span class="h-touch">8 screens · swipe, tap to enlarge</span></span></div>
+            <div class="screens phone" data-gallery>
+              <figure class="screen">
+                <button type="button" class="screen-btn" data-zoom="assets/img/flora/01-loading.webp" data-title="Loading" data-alt="Flora loading screen downloading photos and 3D models, 11 of 37"><img src="assets/img/flora/01-loading.webp" alt="Flora loading screen downloading photos and 3D models, 11 of 37" width="720" height="1449" loading="lazy" decoding="async"></button>
+                <figcaption><span class="num">01</span><b>Loading</b><span>Downloads the latest plant photos and 3D models.</span></figcaption>
+              </figure>
+              <figure class="screen">
+                <button type="button" class="screen-btn" data-zoom="assets/img/flora/02-home.webp" data-title="Home" data-alt="Flora home screen with Identify, Library, and Exit buttons"><img src="assets/img/flora/02-home.webp" alt="Flora home screen with Identify, Library, and Exit buttons" width="720" height="1449" loading="lazy" decoding="async"></button>
+                <figcaption><span class="num">02</span><b>Home</b><span>Identify a plant or browse the library.</span></figcaption>
+              </figure>
+              <figure class="screen">
+                <button type="button" class="screen-btn" data-zoom="assets/img/flora/03-scan.webp" data-title="Scan" data-alt="Camera screen framing a Lemonsito fruit held in a palm"><img src="assets/img/flora/03-scan.webp" alt="Camera screen framing a Lemonsito fruit held in a palm" width="720" height="1449" loading="lazy" decoding="async"></button>
+                <figcaption><span class="num">03</span><b>Scan</b><span>Frame the plant and capture it.</span></figcaption>
+              </figure>
+              <figure class="screen">
+                <button type="button" class="screen-btn" data-zoom="assets/img/flora/04-result.webp" data-title="Result" data-alt="Result screen identifying Lemonsito (Citrus microcarpa) at a 92% match, with its traditional medical use and the illness Pasma"><img src="assets/img/flora/04-result.webp" alt="Result screen identifying Lemonsito (Citrus microcarpa) at a 92% match, with its traditional medical use and the illness Pasma" width="720" height="1449" loading="lazy" decoding="async"></button>
+                <figcaption><span class="num">04</span><b>Result</b><span>Lemonsito at a 92% match, with its use and the illness it treats.</span></figcaption>
+              </figure>
+              <figure class="screen">
+                <button type="button" class="screen-btn" data-zoom="assets/img/flora/05-3d-model.webp" data-title="3D model" data-alt="3D model of a potted Lemonsito plant with a Fruit part button"><img src="assets/img/flora/05-3d-model.webp" alt="3D model of a potted Lemonsito plant with a Fruit part button" width="720" height="1449" loading="lazy" decoding="async"></button>
+                <figcaption><span class="num">05</span><b>3D model</b><span>Drag to rotate, pinch to zoom, and tap a plant part.</span></figcaption>
+              </figure>
+              <figure class="screen">
+                <button type="button" class="screen-btn" data-zoom="assets/img/flora/06-plant-part.webp" data-title="Plant part" data-alt="3D model zoomed in on Lemonsito fruits, with a card explaining how the fruit is prepared"><img src="assets/img/flora/06-plant-part.webp" alt="3D model zoomed in on Lemonsito fruits, with a card explaining how the fruit is prepared" width="720" height="1449" loading="lazy" decoding="async"></button>
+                <figcaption><span class="num">06</span><b>Plant part</b><span>Tapping Fruit zooms in and shows how it is prepared.</span></figcaption>
+              </figure>
+              <figure class="screen">
+                <button type="button" class="screen-btn" data-zoom="assets/img/flora/07-ar.webp" data-title="AR view" data-alt="AR view with a Lemonsito 3D model placed on a tiled floor"><img src="assets/img/flora/07-ar.webp" alt="AR view with a Lemonsito 3D model placed on a tiled floor" width="720" height="1449" loading="lazy" decoding="async"></button>
+                <figcaption><span class="num">07</span><b>AR view</b><span>Lemonsito placed on the floor, ready for a photo or video.</span></figcaption>
+              </figure>
+              <figure class="screen">
+                <button type="button" class="screen-btn" data-zoom="assets/img/flora/08-library.webp" data-title="Library" data-alt="Library screen listing documented species with photos and conservation status"><img src="assets/img/flora/08-library.webp" alt="Library screen listing documented species with photos and conservation status" width="720" height="1449" loading="lazy" decoding="async"></button>
+                <figcaption><span class="num">08</span><b>Library</b><span>Browse and search the documented species.</span></figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="ppanel" role="tabpanel" id="admin" aria-labelledby="tab-admin" hidden>
+            <div class="ppanel-head">
+              <span class="tag">For Flora's administrators</span>
+              <p>The desktop app for managing everything the mobile app shows. Every change is saved to Supabase, so phones pick it up the next time they sync.</p>
+            </div>
+            <ul class="feat-list"><li><b>Sign-in</b><span>Only active admins can sign in, with email and password through Supabase.</span></li><li><b>Dashboard</b><span>Totals for species, species missing a photo, the current detection model version, and active admins, plus recent updates and missing-photo warnings.</span></li><li><b>Species</b><span>Add and edit each plant: names, conservation status, medicinal use, illnesses treated, parts used, growth form, photo, 3D model (.glb), and detector class. Deactivate or restore a species. A checklist shows what each entry is missing.</span></li><li><b>3D framing</b><span>Set each model's default camera view, its zoom limit, and a camera view for every plant part.</span></li><li><b>Model release</b><span>Upload a new detection model (.tflite) with release notes, publish it as a new version, see the history, and roll back.</span></li><li><b>Admins</b><span>See everyone who can make changes, set their role (Admin or Editor), rename them, and deactivate or reactivate their accounts.</span></li></ul>
+            <div class="ppanel-row"><span class="mini-label">Built with</span><div class="chips"><span class="chip green">Flutter (desktop)</span><span class="chip green">Dart</span><span class="chip green">Supabase</span></div></div>
+            <div class="ppanel-row"><span class="mini-label">Screens</span><span class="hint"><span class="h-mouse">10 screens · select the large view to enlarge</span><span class="h-touch">10 screens · swipe, tap to enlarge</span></span></div>
+            <div class="deck" data-deck>
+              <figure class="deck-stage">
+                <button type="button" class="deck-main"><img class="deck-img" src="assets/img/flora/admin/01-sign-in.webp" alt="Flora Admin sign-in screen with email and password fields" width="1440" height="743" loading="lazy" decoding="async"></button>
+                <figcaption><span class="num">01</span><b>Sign-in</b><span>Only Flora team admins can sign in.</span></figcaption>
+              </figure>
+              <div class="deck-thumbs">
+                <button type="button" class="deck-thumb" data-zoom="assets/img/flora/admin/01-sign-in.webp" data-title="Sign-in" data-cap="Only Flora team admins can sign in." data-alt="Flora Admin sign-in screen with email and password fields" aria-pressed="true"><img src="assets/img/flora/admin/01-sign-in-sm.webp" srcset="assets/img/flora/admin/01-sign-in-sm.webp 320w, assets/img/flora/admin/01-sign-in.webp 1440w" sizes="(max-width: 640px) 86vw, 130px" alt="" width="320" height="165" loading="lazy" decoding="async"><span><i>01</i>Sign-in</span><small class="cap">Only Flora team admins can sign in.</small></button>
+                <button type="button" class="deck-thumb" data-zoom="assets/img/flora/admin/02-dashboard.webp" data-title="Dashboard" data-cap="Totals for species, missing photos, the model version, and admins, plus recent updates." data-alt="Flora Admin dashboard showing 27 species, 0 missing photos, model v7, and recently updated species" aria-pressed="false"><img src="assets/img/flora/admin/02-dashboard-sm.webp" srcset="assets/img/flora/admin/02-dashboard-sm.webp 320w, assets/img/flora/admin/02-dashboard.webp 1440w" sizes="(max-width: 640px) 86vw, 130px" alt="" width="320" height="165" loading="lazy" decoding="async"><span><i>02</i>Dashboard</span><small class="cap">Totals for species, missing photos, the model version, and admins, plus recent updates.</small></button>
+                <button type="button" class="deck-thumb" data-zoom="assets/img/flora/admin/03-species.webp" data-title="Species" data-cap="Search, filter by illness or completeness, and sort the catalog." data-alt="Species list with search, illness and completeness filters, and each species' status, 3D model, and completeness" aria-pressed="false"><img src="assets/img/flora/admin/03-species-sm.webp" srcset="assets/img/flora/admin/03-species-sm.webp 320w, assets/img/flora/admin/03-species.webp 1440w" sizes="(max-width: 640px) 86vw, 130px" alt="" width="320" height="165" loading="lazy" decoding="async"><span><i>03</i>Species</span><small class="cap">Search, filter by illness or completeness, and sort the catalog.</small></button>
+                <button type="button" class="deck-thumb" data-zoom="assets/img/flora/admin/04-new-species.webp" data-title="New species" data-cap="Names, detector class, and conservation status, with a completeness checklist." data-alt="Add New Species form with common name, scientific name, detector class, conservation status, and an entry completeness checklist" aria-pressed="false"><img src="assets/img/flora/admin/04-new-species-sm.webp" srcset="assets/img/flora/admin/04-new-species-sm.webp 320w, assets/img/flora/admin/04-new-species.webp 1440w" sizes="(max-width: 640px) 86vw, 130px" alt="" width="320" height="165" loading="lazy" decoding="async"><span><i>04</i>New species</span><small class="cap">Names, detector class, and conservation status, with a completeness checklist.</small></button>
+                <button type="button" class="deck-thumb" data-zoom="assets/img/flora/admin/05-medicinal-info.webp" data-title="Medicinal info" data-cap="Traditional use, plant part used, growth form, and the illnesses it treats." data-alt="Medicinal information section with traditional medical use, plant part used, growth form, and illnesses treated" aria-pressed="false"><img src="assets/img/flora/admin/05-medicinal-info-sm.webp" srcset="assets/img/flora/admin/05-medicinal-info-sm.webp 320w, assets/img/flora/admin/05-medicinal-info.webp 1440w" sizes="(max-width: 640px) 86vw, 130px" alt="" width="320" height="165" loading="lazy" decoding="async"><span><i>05</i>Medicinal info</span><small class="cap">Traditional use, plant part used, growth form, and the illnesses it treats.</small></button>
+                <button type="button" class="deck-thumb" data-zoom="assets/img/flora/admin/06-media-parts.webp" data-title="Media &amp; parts" data-cap="Photo, .glb 3D model, and the plant parts shown in the 3D viewer." data-alt="Media section for a photo and a .glb 3D model, plus the plant part breakdown" aria-pressed="false"><img src="assets/img/flora/admin/06-media-parts-sm.webp" srcset="assets/img/flora/admin/06-media-parts-sm.webp 320w, assets/img/flora/admin/06-media-parts.webp 1440w" sizes="(max-width: 640px) 86vw, 130px" alt="" width="320" height="165" loading="lazy" decoding="async"><span><i>06</i>Media &amp; parts</span><small class="cap">Photo, .glb 3D model, and the plant parts shown in the 3D viewer.</small></button>
+                <button type="button" class="deck-thumb" data-zoom="assets/img/flora/admin/07-3d-framing.webp" data-title="3D framing" data-cap="Set the opening view, the zoom limit, and a camera view for each part." data-alt="3D Framing screen with the Aritana model and settings for the default view, zoom limit, and leaves" aria-pressed="false"><img src="assets/img/flora/admin/07-3d-framing-sm.webp" srcset="assets/img/flora/admin/07-3d-framing-sm.webp 320w, assets/img/flora/admin/07-3d-framing.webp 1440w" sizes="(max-width: 640px) 86vw, 130px" alt="" width="320" height="165" loading="lazy" decoding="async"><span><i>07</i>3D framing</span><small class="cap">Set the opening view, the zoom limit, and a camera view for each part.</small></button>
+                <button type="button" class="deck-thumb" data-zoom="assets/img/flora/admin/08-model-releases.webp" data-title="Model releases" data-cap="The live detection model and its version history." data-alt="Model Releases screen with v7 live, released November 5, 2026, 9.4 MB, detecting 10 species" aria-pressed="false"><img src="assets/img/flora/admin/08-model-releases-sm.webp" srcset="assets/img/flora/admin/08-model-releases-sm.webp 320w, assets/img/flora/admin/08-model-releases.webp 1440w" sizes="(max-width: 640px) 86vw, 130px" alt="" width="320" height="165" loading="lazy" decoding="async"><span><i>08</i>Model releases</span><small class="cap">The live detection model and its version history.</small></button>
+                <button type="button" class="deck-thumb" data-zoom="assets/img/flora/admin/09-upload-model.webp" data-title="Upload model" data-cap="Publish a new .tflite model with notes on what changed." data-alt="Upload new model dialog to publish v8 with a .tflite file and notes on what changed" aria-pressed="false"><img src="assets/img/flora/admin/09-upload-model-sm.webp" srcset="assets/img/flora/admin/09-upload-model-sm.webp 320w, assets/img/flora/admin/09-upload-model.webp 1440w" sizes="(max-width: 640px) 86vw, 130px" alt="" width="320" height="165" loading="lazy" decoding="async"><span><i>09</i>Upload model</span><small class="cap">Publish a new .tflite model with notes on what changed.</small></button>
+                <button type="button" class="deck-thumb" data-zoom="assets/img/flora/admin/10-admins.webp" data-title="Admins" data-cap="Set each person's role, or deactivate their account." data-alt="Admins screen listing an editor and an admin with their roles and status, with emails hidden" aria-pressed="false"><img src="assets/img/flora/admin/10-admins-sm.webp" srcset="assets/img/flora/admin/10-admins-sm.webp 320w, assets/img/flora/admin/10-admins.webp 1440w" sizes="(max-width: 640px) 86vw, 130px" alt="" width="320" height="165" loading="lazy" decoding="async"><span><i>10</i>Admins</span><small class="cap">Set each person's role, or deactivate their account.</small></button>
+              </div>
+            </div>
+          </div>
+          </div>
+        </section>
+        <section class="proj-section" id="architecture" aria-labelledby="architecture-h">
+          <h2 id="architecture-h">How the parts connect</h2>
+          <div class="arch" role="img" aria-label="The admin desktop app writes to Supabase, and the mobile app reads from Supabase">
+            <div class="arch-node"><span class="tag">Admin desktop app</span><b>Flutter desktop</b><span>Manages species, photos, 3D models, and detection model releases</span></div>
+            <div class="arch-arrow" aria-hidden="true"><span>saves changes</span></div>
+            <div class="arch-node hub"><span class="tag">Backend</span><b>Supabase</b><span>Database, sign-in, files (.glb models, photos), and .tflite model versions</span></div>
+            <div class="arch-arrow" aria-hidden="true"><span>syncs data</span></div>
+            <div class="arch-node"><span class="tag">Mobile app</span><b>Flutter + Kotlin</b><span>Detects plants on the phone, shows plant pages, 3D models, and AR</span></div>
+          </div>
+        </section>
+        <section class="proj-section" id="plants" aria-labelledby="plants-h">
+          <h2 id="plants-h">Plants Flora identifies</h2>
+          <div class="herbarium inline">
+            <div class="herbarium-head"><h3>10 medicinal plants</h3><small>Status ref. DENR DAO 2026-20</small></div>
+            <ul class="specimens">
+            <li><b>Aritana</b><span class="species">Kalanchoe pinnata</span></li>
+            <li><b>Artamisa</b><span class="species">Artemisia vulgaris</span></li>
+            <li><b>Buyo</b><span class="species">Piper betle</span><span class="ows" title="Other Wildlife Species">OWS</span></li>
+            <li><b>Guyabano</b><span class="species">Annona muricata</span></li>
+            <li><b>Herba-buena</b><span class="species">Mentha arvensis</span></li>
+            <li><b>Lakad bulan</b><span class="species">Blumea balsamifera</span><span class="ows" title="Other Wildlife Species">OWS</span></li>
+            <li><b>Lemonsito</b><span class="species">Citrus microcarpa</span></li>
+            <li><b>Mayana</b><span class="species">Plectranthus scutellarioides</span><span class="ows" title="Other Wildlife Species">OWS</span></li>
+            <li><b>Oregano</b><span class="species">Plectranthus amboinicus</span></li>
+            <li><b>Torog-torog</b><span class="species">Mimosa pudica</span></li>
+            </ul>
+            <p class="legend">OWS: Other Wildlife Species under DENR DAO 2026-20. The other seven plants are not covered by the order.</p>
+          </div>
+        </section>
+        <section class="proj-section" id="models3d" aria-labelledby="models3d-h">
+          <h2 id="models3d-h">3D plant models</h2>
+          <p>Every plant in Flora has a 3D model. Users can rotate it, tap a part like Leaves or Roots to zoom to it, and place it in their space with AR. I built all 10 models with Python scripts in Blender.</p>
+          <a class="link-card" href="project-flora-3d.html">
+            <span class="link-card-cover"><svg viewBox="0 0 400 250" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+          <defs><radialGradient id="g3d" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#0E4A2A"/><stop offset="1" stop-color="#052E16"/></radialGradient></defs>
+          <rect width="400" height="250" fill="url(#g3d)"/>
+          <g stroke="#1E5A36" stroke-width="1"><path d="M0 200h400M0 170h400M60 250 140 140M340 250 260 140M200 250V140"/></g>
+          <g transform="translate(125 14) scale(.75)">
+            <path d="M100 150V70" stroke="#4ADE80" stroke-width="5" stroke-linecap="round"/>
+            <ellipse cx="72" cy="92" rx="30" ry="12" transform="rotate(-30 72 92)" fill="#22C55E"/>
+            <ellipse cx="128" cy="80" rx="30" ry="12" transform="rotate(28 128 80)" fill="#4ADE80"/>
+            <ellipse cx="84" cy="58" rx="22" ry="9" transform="rotate(-48 84 58)" fill="#4ADE80"/>
+            <ellipse cx="116" cy="118" rx="24" ry="10" transform="rotate(22 116 118)" fill="#16A34A"/>
+            <path d="M100 168c-6 10-16 14-24 20M100 168c4 12 14 16 22 22M100 168v24" stroke="#A7C4B2" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M50 150h100l-12 64H62L50 150Z" fill="#22D3EE" fill-opacity=".14" stroke="#22D3EE" stroke-width="2.5" stroke-linejoin="round"/>
+            <ellipse cx="100" cy="158" rx="46" ry="6" fill="#3F2A1A" fill-opacity=".7"/>
+          </g>
+        </svg></span>
+            <span class="link-card-body"><span class="tag">Related project · 3D modeling</span><b>Flora 3D Plant Models</b><span>See the models, how they are made, and the design decisions behind them.</span><span class="go">Open project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+          </a>
+        </section>
+        <section class="proj-section" id="model" aria-labelledby="model-h">
+          <h2 id="model-h">Detection model performance</h2>
+          <p>Flora uses a YOLO26 object detection model, so it is measured with several scores instead of one "accuracy" number. These are its results on 320 test photos that the model never saw during training.</p>
+          <div class="metrics"><div class="metric">
+              <span class="metric-name">mAP50</span>
+              <b>0.983</b>
+              <span class="meter" aria-hidden="true"><i style="width:98.3%"></i></span>
+              <span class="metric-desc">Main overall score. A detection counts when the plant is named correctly and its box overlaps the correct box by at least half.</span>
+            </div><div class="metric">
+              <span class="metric-name">mAP50-95</span>
+              <b>0.958</b>
+              <span class="meter" aria-hidden="true"><i style="width:95.8%"></i></span>
+              <span class="metric-desc">The stricter version, where the box must fit the leaf more closely.</span>
+            </div><div class="metric">
+              <span class="metric-name">Precision</span>
+              <b>0.992</b>
+              <span class="meter" aria-hidden="true"><i style="width:99.2%"></i></span>
+              <span class="metric-desc">When Flora was at least 70% confident, 99.2% of its answers were correct.</span>
+            </div><div class="metric">
+              <span class="metric-name">Recall</span>
+              <b>0.951</b>
+              <span class="meter" aria-hidden="true"><i style="width:95.1%"></i></span>
+              <span class="metric-desc">Flora found 95.1% of the plants in the test photos.</span>
+            </div></div>
+          <p>By plant, recall ranged from 0.880 for Oregano to a perfect 1.000 for Aritana, Buyo, Guyabano, and Lakad bulan.</p>
+          <div class="dataset">
+            <div class="dataset-head"><h3>Dataset</h3><span>3,200 photos: 300 per plant, plus 200 photos with no plant</span></div>
+            <div class="split" role="img" aria-label="Training 2,240 photos (70%), validation 640 (20%), test 320 (10%)">
+              <span class="seg train" style="width:70%"><b>2,240</b> training</span>
+              <span class="seg val" style="width:20%"><b>640</b> validation</span>
+              <span class="seg test" style="width:10%"><b>320</b> test</span>
+            </div>
+            <p class="legend">Augmentation increased the 2,240 training photos to 3,373. The 640 validation photos checked the model during training, and the 320 test photos were kept out for the final scores above.</p>
+          </div>
+        </section>
+        <section class="proj-section" id="build" aria-labelledby="build-h">
+          <h2 id="build-h">How it was built</h2>
+          <ul class="steps">
+            <li><b>Design</b><span>I designed the screens for both apps in Figma.</span></li>
+            <li><b>Detection model</b><span>I collected 3,200 photos, trained a YOLO26 object detection model, and exported it to TensorFlow Lite so it runs on the phone.</span></li>
+            <li><b>Mobile app</b><span>Built in Flutter and Dart, with the camera scanning flow, plant pages, and a 3D viewer using model_viewer_plus.</span></li>
+            <li><b>AR</b><span>A native Kotlin screen using ARCore and SceneView finds the floor and pins the plant's .glb model in place, with Jetpack Compose controls. Flutter opens it through a platform channel. If it can't start, Flora falls back to Chrome's WebXR, then Google Scene Viewer.</span></li>
+            <li><b>Backend</b><span>Supabase stores the plant data, admin accounts, photos, 3D models, and detection model versions.</span></li>
+            <li><b>Admin desktop app</b><span>Built in Flutter for desktop, so admins can manage content and release new detection models without updating the app.</span></li>
+            <li><b>3D models</b><span>Python scripts in Blender (bpy) build each plant's geometry, add materials and textures, and export it as .glb. See <a href="project-flora-3d.html">Flora 3D Plant Models</a>.</span></li>
+          </ul>
+        </section>
+        <section class="proj-section" id="testing" aria-labelledby="testing-h">
+          <h2 id="testing-h">Testing and evaluation</h2>
+          <p>All 66 third-year BS Biology students (sections 3A and 3B) evaluated Flora using a 33-item questionnaire based on ISO/IEC 25010. Section 3A was evaluated on November 5, 2026, and 3B on November 9, 2026.</p>
+          <div class="eval">
+            <div class="eval-overall">
+              <span class="metric-name">Overall weighted mean</span>
+              <b>4.76<small> / 5</small></b>
+              <span class="meter" aria-hidden="true"><i style="width:95.2%"></i></span>
+              <span class="verdict">Strongly Agree (Excellent)</span>
+            </div>
+            <div class="table-wrap">
+              <table class="eval-table">
+                <caption class="sr-only">Evaluation results by ISO/IEC 25010 quality characteristic</caption>
+                <thead><tr><th scope="col">Quality characteristic</th><th scope="col">Mean</th><th scope="col">Cronbach's α</th><th scope="col">Interpretation</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Functional Suitability</th><td data-label="Mean">4.81</td><td data-label="Cronbach's α">0.917</td><td data-label="Interpretation">Strongly Agree</td></tr>
+                  <tr><th scope="row">Usability</th><td data-label="Mean">4.78</td><td data-label="Cronbach's α">0.942</td><td data-label="Interpretation">Strongly Agree</td></tr>
+                  <tr><th scope="row">Performance Efficiency</th><td data-label="Mean">4.68</td><td data-label="Cronbach's α">0.852</td><td data-label="Interpretation">Strongly Agree</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <dl class="method">
+            <dt>Respondents</dt><dd>66 students, total enumeration of BS Biology 3A and 3B</dd>
+            <dt>Instrument</dt><dd>33 items on a 5-point Likert scale, from 5 (Strongly Agree) to 1 (Strongly Disagree)</dd>
+            <dt>Validation</dt><dd>Pilot test with a separate group of 66 students, analyzed in SmartPLS 4</dd>
+            <dt>Scale</dt><dd>4.20–5.00 is interpreted as Strongly Agree (Excellent)</dd>
+          </dl>
+          <h3 class="sub-h">Faculty stakeholders</h3>
+          <p>Five faculty members tested Flora and gave feedback.</p>
+          <ul class="people">
+            <li><b>Leah Erica B. Ignao, PhD</b><span>Dean, College of Science</span></li>
+            <li><b>Dr. Darwin A. Garbeles</b><span>Department Chair, Biological Science Department</span></li>
+            <li><b>Karen Eyre Moshie O. Artiaga</b><span>Museum Curator and Assistant Professor, College of Science</span></li>
+            <li><b>Dr. Calyd T. Cerio</b><span>Faculty, College of Agribusiness and Community Development</span></li>
+            <li><b>Darwin P. Plaza</b><span>Faculty, College of Education</span></li>
+          </ul>
+        </section>
+        <section class="proj-section" id="recognition" aria-labelledby="recognition-h">
+          <h2 id="recognition-h">Recognition</h2>
+          <ul class="steps">
+            <li><b>2nd Best Poster</b><span>Certificate of Commendation, RESILIENT FUTURES 2026 International Conference, Partido State University, September 30, 2026.</span></li>
+            <li><b>Research forum</b><span>Presented at the BCAARRD Student Research and Technology Forum in AANR, November 17, 2026.</span></li>
+          </ul>
+          <a class="more-link" href="credentials.html">View certificates <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </section>
+        <section class="proj-section" id="next" aria-labelledby="next-h">
+          <h2 id="next-h">What's next</h2>
+          <p>Flora has been defended. Next, I plan to keep growing the plant detection dataset so scanning works even more reliably in different conditions. Because the admin app can publish new detection models, an improved model reaches users without a new app version. The Android app is available to download as an APK from GitHub Releases.</p>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <section class="proj-pager" aria-label="More projects">
+    <div class="wrap">
+      <a class="pager-all" href="work.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m0 0 6 6m-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> All projects</a>
+      <span></span>
+      <a class="pager-card next" href="project-flora-3d.html"><span class="tag">Next project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Flora 3D Plant Models</b><span>Part of Flora</span></a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-brand">
+      <b>Charls John C. Cordova</b>
+      <span>Web &amp; mobile developer · UI/UX designer</span>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="index.html">Home</a><a href="work.html">Work</a><a href="credentials.html">Credentials</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    </nav>
+    <span class="foot-copy">© 2026 Charls John C. Cordova · Built with HTML, CSS, and JavaScript</span>
+  </div>
+</footer>
+<nav class="tabbar" aria-label="Main">
+  <a href="index.html"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V19a1 1 0 0 1-1 1h-4.5v-5.5h-5V20H5a1 1 0 0 1-1-1v-8.5Z" stroke-linejoin="round"/></svg></span><span class="tl">Home</span></a>
+  <a href="work.html" aria-current="true"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.6"/><rect x="13" y="4" width="7" height="7" rx="1.6"/><rect x="4" y="13" width="7" height="7" rx="1.6"/><rect x="13" y="13" width="7" height="7" rx="1.6"/></svg></span><span class="tl">Work</span></a>
+  <a href="credentials.html"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="m8.6 13.1-1.4 6.9 4.8-2.6 4.8 2.6-1.4-6.9" stroke-linejoin="round"/></svg></span><span class="tl">Credentials</span></a>
+  <a href="about.html"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20c.9-3.8 3.9-6 7.5-6s6.6 2.2 7.5 6" stroke-linecap="round"/></svg></span><span class="tl">About</span></a>
+  <a href="contact.html"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4.5 7 7.5 6 7.5-6" stroke-linejoin="round"/></svg></span><span class="tl">Contact</span></a>
+</nav>
+<dialog class="lightbox" id="lightbox" aria-labelledby="lb-title">
+  <div class="lb-inner">
+    <div class="lb-top">
+      <p id="lb-title">Certificate</p>
+      <div class="lb-actions">
+        <button class="lb-nav" type="button" id="lb-prev" aria-label="Previous" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m15 18-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button class="lb-nav" type="button" id="lb-next" aria-label="Next" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 18 6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button class="lb-close" type="button" id="lb-close">Close</button>
+      </div>
+    </div>
+    <img id="lb-img" src="data:," alt="">
+    <p class="lb-hint">Turn your phone sideways for a bigger view</p>
+  </div>
+</dialog>
+<script src="js/main.js"></script>
+</body>
+</html>

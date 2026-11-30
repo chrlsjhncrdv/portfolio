@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Flora 3D Plant Models · Charls John Cordova</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Flora 3D Plant Models: Ten medicinal plant models built with Python scripts in Blender, used in Flora's 3D viewer and AR.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2315803D'/%3E%3Ctext x='16' y='20.5' text-anchor='middle' font-family='Arial,Helvetica,sans-serif' font-size='11.5' font-weight='800' letter-spacing='-.3' fill='%23fff'%3ECJC%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="CJ Cordova">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Charls John Cordova, home">
+      <span class="brand-mark" aria-hidden="true">CJC</span>
+      Charls John Cordova
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" id="menu-btn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      Menu
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="work.html" aria-current="page">Work</a>
+      <a href="credentials.html">Credentials</a>
+      <a href="about.html">About</a>
+      <a class="btn btn-primary" href="contact.html">Contact me</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="proj-head has-art">
+    <div class="wrap">
+      <div class="proj-top">
+        <a class="back-link" href="work.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m0 0 6 6m-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> All projects</a>
+        <button class="share-btn" type="button" data-share-title="Flora 3D Plant Models" data-share-text="Flora 3D Plant Models: Ten medicinal plant models built with Python scripts in Blender, used in Flora's 3D viewer and AR." hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 15V4m0 0L8 8m4-4 4 4M5 13v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg> Share</button>
+      </div>
+      <div class="proj-intro">
+        <div class="proj-tags"><span>3D modeling</span><span>Part of Flora</span></div>
+        <h1>Flora 3D Plant Models</h1>
+        <p class="proj-sub">Procedural 3D models of the 10 medicinal plants in the Flora app</p>
+        <p class="proj-summary">Every plant in Flora is a 3D model that users can rotate, explore by plant part, and place in their space with AR. You can rotate all 10 models on this page. I built all of them with Python scripts in Blender, so each plant is made the same way and can be rebuilt quickly when the design changes.</p>
+        <ul class="proj-stats n3" aria-label="Highlights"><li><b>10</b><span>plant models</span></li><li><b>3</b><span>script stages: geometry, materials, export</span></li><li><b>1</b><span>.glb per plant, used in 3D and AR</span></li></ul>
+      <div class="proj-links"><a class="btn btn-primary" href="project-flora.html">Open the Flora project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      </div>
+      <div class="proj-art fan" role="img" aria-label="Flora app screens showing a 3D plant model, a zoomed-in plant part, and the model placed in AR">
+        <div class="ha-phone p1"><img src="assets/img/flora/06-plant-part.webp" alt="" width="720" height="1449"></div><div class="ha-phone p2"><img src="assets/img/flora/05-3d-model.webp" alt="" width="720" height="1449"></div><div class="ha-phone p3"><img src="assets/img/flora/07-ar.webp" alt="" width="720" height="1449"></div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="subnav" aria-label="On this page">
+    <div class="wrap">
+      <span class="subnav-label">On this page</span>
+      <div class="subnav-links" id="subnav-links">
+        <a href="#viewer">Models</a>
+        <a href="#pipeline">Pipeline</a>
+        <a href="#decisions">Design decisions</a>
+        <a href="#inapp">In the app</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="section tight proj-body">
+    <div class="wrap">
+      <aside class="proj-aside" aria-label="Project overview">
+        <div class="overview">
+          <span class="tag">Overview</span>
+          <dl class="facts">
+          <div class="fact"><dt>Role</dt><dd>3D modeler</dd></div>
+          <div class="fact"><dt>Part of</dt><dd><a href="project-flora.html">Flora</a> (capstone)</dd></div>
+          <div class="fact"><dt>Tools</dt><dd>Blender with Python (bpy)</dd></div>
+          <div class="fact"><dt>Output</dt><dd>.glb (glTF) files</dd></div>
+          <div class="fact"><dt>Models</dt><dd>10 medicinal plants</dd></div>
+          <div class="fact"><dt>Year</dt><dd>2026</dd></div>
+          </dl>
+          <div class="chips"><span class="chip green">Blender</span><span class="chip green">Python (bpy)</span><span class="chip green">glTF (.glb)</span><span class="chip green">model_viewer_plus</span><span class="chip green">ARCore</span></div>
+        </div>
+      </aside>
+      <div class="proj-content">
+        <section class="proj-section" id="viewer" aria-labelledby="viewer-h">
+          <h2 id="viewer-h">The models</h2>
+          <p>Drag to rotate each model, and scroll or pinch to zoom. These are the same .glb files the Flora app uses, with smaller textures for the web.</p>
+          <div class="mv">
+            <div class="mv-stage">
+              <model-viewer id="mv" src="assets/models/aritana.glb" alt="3D model of Aritana (Kalanchoe pinnata)" camera-controls auto-rotate auto-rotate-delay="1500" rotation-per-second="20deg" shadow-intensity="1" shadow-softness="0.9" exposure="1.05" touch-action="pan-y" interaction-prompt="none" loading="lazy">
+                <div class="mv-progress" slot="progress-bar"><span id="mv-bar"></span></div>
+              </model-viewer>
+              <div class="mv-label" aria-live="polite"><b id="mv-name">Aritana</b><span class="species" id="mv-sci">Kalanchoe pinnata</span><span class="ows" id="mv-ows" title="Other Wildlife Species" hidden>OWS</span></div>
+              <span class="mv-hint">Drag to rotate · Pinch or scroll to zoom</span>
+              <noscript><p class="mv-noscript">Turn on JavaScript to view the 3D models.</p></noscript>
+            </div>
+            <div class="mv-picker" role="group" aria-label="Choose a plant">
+              <button type="button" class="mv-pick" data-src="assets/models/aritana.glb" data-name="Aritana" data-sci="Kalanchoe pinnata" data-ows="0" aria-pressed="true"><b>Aritana</b><span class="species">Kalanchoe pinnata</span></button><button type="button" class="mv-pick" data-src="assets/models/artamisa.glb" data-name="Artamisa" data-sci="Artemisia vulgaris" data-ows="0" aria-pressed="false"><b>Artamisa</b><span class="species">Artemisia vulgaris</span></button><button type="button" class="mv-pick" data-src="assets/models/buyo.glb" data-name="Buyo" data-sci="Piper betle" data-ows="1" aria-pressed="false"><b>Buyo</b><span class="species">Piper betle</span></button><button type="button" class="mv-pick" data-src="assets/models/guyabano.glb" data-name="Guyabano" data-sci="Annona muricata" data-ows="0" aria-pressed="false"><b>Guyabano</b><span class="species">Annona muricata</span></button><button type="button" class="mv-pick" data-src="assets/models/herba-buena.glb" data-name="Herba-buena" data-sci="Mentha arvensis" data-ows="0" aria-pressed="false"><b>Herba-buena</b><span class="species">Mentha arvensis</span></button><button type="button" class="mv-pick" data-src="assets/models/lakad-bulan.glb" data-name="Lakad bulan" data-sci="Blumea balsamifera" data-ows="1" aria-pressed="false"><b>Lakad bulan</b><span class="species">Blumea balsamifera</span></button><button type="button" class="mv-pick" data-src="assets/models/lemonsito.glb" data-name="Lemonsito" data-sci="Citrus microcarpa" data-ows="0" aria-pressed="false"><b>Lemonsito</b><span class="species">Citrus microcarpa</span></button><button type="button" class="mv-pick" data-src="assets/models/mayana.glb" data-name="Mayana" data-sci="Plectranthus scutellarioides" data-ows="1" aria-pressed="false"><b>Mayana</b><span class="species">Plectranthus scutellarioides</span></button><button type="button" class="mv-pick" data-src="assets/models/oregano.glb" data-name="Oregano" data-sci="Plectranthus amboinicus" data-ows="0" aria-pressed="false"><b>Oregano</b><span class="species">Plectranthus amboinicus</span></button><button type="button" class="mv-pick" data-src="assets/models/torog-torog.glb" data-name="Torog-torog" data-sci="Mimosa pudica" data-ows="0" aria-pressed="false"><b>Torog-torog</b><span class="species">Mimosa pudica</span></button>
+            </div>
+          </div>
+          <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+        </section>
+        <section class="proj-section" id="pipeline" aria-labelledby="pipeline-h">
+          <h2 id="pipeline-h">How the models are made</h2>
+          <p>A Python script in Blender builds each plant in three stages. Because the plants are generated by code, changing a shared part, like the pot, updates every model.</p>
+          <ul class="steps">
+            <li><b>1. Geometry</b><span>The script builds the plant's stems, leaves, and roots.</span></li>
+            <li><b>2. Materials and textures</b><span>It adds colors, textures, and surface detail.</span></li>
+            <li><b>3. Export</b><span>Each plant is exported as a .glb (glTF) file, the format used by both the 3D viewer and AR.</span></li>
+          </ul>
+        </section>
+        <section class="proj-section" id="decisions" aria-labelledby="decisions-h">
+          <h2 id="decisions-h">Design decisions</h2>
+          <ul class="feat-list"><li><b>One pot for every plant</b><span>Every plant sits in the same transparent pot module, so the models look consistent.</span></li><li><b>Roots only when used</b><span>Plants whose roots are used in treatment, like Lakad bulan, show their roots through the transparent pot. Plants whose roots aren't used, like Mayana, Herba-buena, and Torog-torog, have no roots.</span></li><li><b>Two pot sizes</b><span>Trees like Guyabano and Lemonsito use a larger pot. The other plants share the small one.</span></li><li><b>Same file for 3D and AR</b><span>One .glb per plant works in the in-app viewer and in AR, so there is only one model to maintain.</span></li></ul>
+        </section>
+        <section class="proj-section" id="inapp" aria-labelledby="inapp-h">
+          <h2 id="inapp-h">How Flora uses them</h2>
+          <ul class="steps">
+            <li><b>3D viewer</b><span>The app shows each model with model_viewer_plus. Buttons for the medicinal parts, like Leaves or Roots, zoom the camera to that part.</span></li>
+            <li><b>Camera views</b><span>In Flora's admin desktop app, the 3D framing screen sets each model's default view, its zoom limit, and the view for every plant part.</span></li>
+            <li><b>AR</b><span>A native ARCore and SceneView screen places the same model on the floor through the phone's camera.</span></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <section class="proj-pager" aria-label="More projects">
+    <div class="wrap">
+      <a class="pager-all" href="work.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m0 0 6 6m-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> All projects</a>
+      <span></span>
+      <a class="pager-card next" href="project-flora.html"><span class="tag">Next project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Flora</b><span>Capstone project</span></a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-brand">
+      <b>Charls John C. Cordova</b>
+      <span>Web &amp; mobile developer · UI/UX designer</span>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="index.html">Home</a><a href="work.html">Work</a><a href="credentials.html">Credentials</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    </nav>
+    <span class="foot-copy">© 2026 Charls John C. Cordova · Built with HTML, CSS, and JavaScript</span>
+  </div>
+</footer>
+<nav class="tabbar" aria-label="Main">
+  <a href="index.html"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V19a1 1 0 0 1-1 1h-4.5v-5.5h-5V20H5a1 1 0 0 1-1-1v-8.5Z" stroke-linejoin="round"/></svg></span><span class="tl">Home</span></a>
+  <a href="work.html" aria-current="true"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.6"/><rect x="13" y="4" width="7" height="7" rx="1.6"/><rect x="4" y="13" width="7" height="7" rx="1.6"/><rect x="13" y="13" width="7" height="7" rx="1.6"/></svg></span><span class="tl">Work</span></a>
+  <a href="credentials.html"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="m8.6 13.1-1.4 6.9 4.8-2.6 4.8 2.6-1.4-6.9" stroke-linejoin="round"/></svg></span><span class="tl">Credentials</span></a>
+  <a href="about.html"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20c.9-3.8 3.9-6 7.5-6s6.6 2.2 7.5 6" stroke-linecap="round"/></svg></span><span class="tl">About</span></a>
+  <a href="contact.html"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4.5 7 7.5 6 7.5-6" stroke-linejoin="round"/></svg></span><span class="tl">Contact</span></a>
+</nav>
+
+<script src="js/main.js"></script>
+</body>
+</html>
