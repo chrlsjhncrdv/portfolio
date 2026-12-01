@@ -120,7 +120,7 @@
             <ul class="feat-list"><li><b>Leaf scanning</b><span>An on-device object detection model (TensorFlow Lite) finds and names the plant in the camera view.</span></li><li><b>Plant information</b><span>Traditional medicinal uses, the illnesses each plant treats, and the parts used.</span></li><li><b>Conservation status</b><span>Six status categories based on DENR DAO 2026-20.</span></li><li><b>3D plant models</b><span>Rotate each plant and tap a part like Leaves or Roots to zoom the camera to it.</span></li><li><b>AR view</b><span>Place the plant's 3D model on the floor through the camera, then take a photo or record a video.</span></li><li><b>Automatic updates</b><span>New plant data syncs from Supabase, and a new detection model downloads the next time the camera opens.</span></li></ul>
             <div class="ppanel-row"><span class="mini-label">Built with</span><div class="chips"><span class="chip green">Flutter</span><span class="chip green">Dart</span><span class="chip green">TensorFlow Lite</span><span class="chip green">Supabase</span><span class="chip green">model_viewer_plus</span><span class="chip green">Kotlin</span><span class="chip green">ARCore</span><span class="chip green">SceneView</span></div></div>
             <div class="ppanel-row"><span class="mini-label">Screens</span><span class="hint"><span class="h-mouse">8 screens · select one to enlarge</span><span class="h-touch">8 screens · swipe, tap to enlarge</span></span></div>
-            <div class="screens phone" data-gallery>
+            <div class="screens phone" data-gallery style="--ar: 720 / 1449">
               <figure class="screen">
                 <button type="button" class="screen-btn" data-zoom="assets/img/flora/01-loading.webp" data-title="Loading" data-alt="Flora loading screen downloading photos and 3D models, 11 of 37"><img src="assets/img/flora/01-loading.webp" alt="Flora loading screen downloading photos and 3D models, 11 of 37" width="720" height="1449" loading="lazy" decoding="async"></button>
                 <figcaption><span class="num">01</span><b>Loading</b><span>Downloads the latest plant photos and 3D models.</span></figcaption>
@@ -273,7 +273,7 @@
         <section class="proj-section" id="build" aria-labelledby="build-h">
           <h2 id="build-h">How it was built</h2>
           <ul class="steps">
-            <li><b>Design</b><span>I designed the screens for both apps in Figma.</span></li>
+            <li><b>Design</b><span>I designed the screens for both apps in Figma. See <a href="project-flora-ux.html">Flora UI/UX Design</a>.</span></li>
             <li><b>Detection model</b><span>I collected 3,200 photos, trained a YOLO26 object detection model, and exported it to TensorFlow Lite so it runs on the phone.</span></li>
             <li><b>Mobile app</b><span>Built in Flutter and Dart, with the camera scanning flow, plant pages, and a 3D viewer using model_viewer_plus.</span></li>
             <li><b>AR</b><span>A native Kotlin screen using ARCore and SceneView finds the floor and pins the plant's .glb model in place, with Jetpack Compose controls. Flutter opens it through a platform channel. If it can't start, Flora falls back to Chrome's WebXR, then Google Scene Viewer.</span></li>
@@ -338,8 +338,8 @@
 
   <section class="proj-pager" aria-label="More projects">
     <div class="wrap">
-      <a class="pager-all" href="work.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m0 0 6 6m-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> All projects</a>
-      <span></span>
+      <a class="pager-card" href="project-flora-ux.html"><span class="tag"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m0 0 6 6m-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Previous project</span><b>Flora UI/UX Design</b><span>Part of Flora</span></a>
+      <a class="pager-all" href="work.html">All projects</a>
       <a class="pager-card next" href="project-flora-3d.html"><span class="tag">Next project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Flora 3D Plant Models</b><span>Part of Flora</span></a>
     </div>
   </section>

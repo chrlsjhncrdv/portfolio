@@ -507,7 +507,7 @@ dialog.lightbox[open]::backdrop { animation: fade-in .3s ease both; }
 .ha-phone { position: absolute; bottom: 0; width: 27%; background: #0B1A11; border: 4px solid #0B1A11; border-radius: 14% / 6.8%; overflow: hidden;
   box-shadow: 0 26px 44px -20px rgba(5, 46, 22, .6), 0 2px 4px rgba(5, 46, 22, .15); animation: art-in .9s var(--ease-out) backwards;
   transition: translate .45s var(--ease-out), rotate .45s var(--ease-out); }
-.ha-phone img { display: block; width: 100%; height: auto; aspect-ratio: 720 / 1449; object-fit: cover; border-radius: 10% / 5%; }
+.ha-phone img { display: block; width: 100%; height: auto; aspect-ratio: var(--ar, 720 / 1449); object-fit: cover; border-radius: 10% / 5%; }
 /* Flora: the admin app's window with two phone screens in front of it */
 .with-desk .p1 { right: 24%; bottom: 6%; z-index: 1; animation-delay: .25s; }
 .with-desk .p2 { right: 1%; z-index: 2; animation-delay: .4s; }
@@ -635,7 +635,7 @@ dialog.lightbox[open]::backdrop { animation: fade-in .3s ease both; }
 .screens { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.4rem .9rem; }
 .screen { margin: 0; display: grid; gap: .65rem; align-content: start; min-width: 0; }
 .screen-btn { display: block; padding: 0; border: 0; background: none; border-radius: 18px; cursor: zoom-in; }
-.screen-btn img { display: block; width: 100%; height: auto; aspect-ratio: 720 / 1449; object-fit: cover; border-radius: 16px; border: 1px solid var(--line); background: var(--mint);
+.screen-btn img { display: block; width: 100%; height: auto; aspect-ratio: var(--ar, 720 / 1449); object-fit: cover; border-radius: 16px; border: 1px solid var(--line); background: var(--mint);
   box-shadow: 0 1px 2px rgba(31, 41, 55, .06), 0 14px 28px -18px rgba(5, 46, 22, .45); transition: transform .35s var(--ease-out), box-shadow .35s var(--ease-out); }
 .screen-btn:hover img { transform: translateY(-4px); box-shadow: 0 2px 4px rgba(31, 41, 55, .06), 0 22px 36px -18px rgba(5, 46, 22, .5); }
 .screen-btn:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
@@ -1187,3 +1187,26 @@ main:has(> .contact-page) { display: flex; flex-direction: column; }
 /* Academic honors rows have no certificate button */
 .timeline.honors li { grid-template-columns: 92px minmax(0, 1fr); }
 @media (max-width: 520px) { .timeline.honors li { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- UI/UX project: user flows and color swatches ---------- */
+.flow { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.flow li { display: grid; gap: .05rem; padding: .6rem .85rem; border: 1px solid var(--line-green); border-radius: var(--r-sm); background: var(--paper); min-width: 0; }
+.flow li:first-child { background: var(--mint); }
+.flow b { font-size: .92rem; font-weight: 600; }
+.flow li span { font-size: var(--t-xs); color: var(--muted); line-height: 1.35; }
+.flow-arrow { display: grid; place-items: center; color: var(--green); }
+.swatches { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; }
+.swatches li { display: grid; grid-template-columns: 44px minmax(0, 1fr); grid-template-areas: "sw name" "sw hex" "use use"; gap: .1rem .75rem; align-items: center; padding: .8rem; border: 1px solid var(--line); border-radius: var(--r); min-width: 0; }
+.swatches .sw { grid-area: sw; width: 44px; height: 44px; border-radius: 10px; border: 1px solid rgba(31, 41, 55, .12); }
+.swatches b { grid-area: name; font-size: .92rem; font-weight: 600; }
+.swatches code { grid-area: hex; font-family: var(--f-mono); font-size: .75rem; color: var(--teal-text); }
+.swatches li > span:last-child { grid-area: use; font-size: var(--t-xs); color: var(--muted); margin-top: .4rem; line-height: 1.4; }
+@media (max-width: 760px) { .swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) {
+  .flow { flex-direction: column; align-items: stretch; gap: .3rem; }
+  .flow-arrow { transform: rotate(90deg); height: 18px; }
+  .flow li { grid-template-columns: auto 1fr; align-items: baseline; gap: .6rem; }
+  .swatches { gap: .5rem; }
+  .swatches li { padding: .7rem; grid-template-columns: 36px minmax(0, 1fr); }
+  .swatches .sw { width: 36px; height: 36px; }
+}

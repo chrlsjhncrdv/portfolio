@@ -214,6 +214,8 @@
     var set = [], pos = 0, owner = null;
     function show(btn) {
       lb.classList.toggle('tall', !!btn.closest('.screens.phone'));
+      var thumb = btn.querySelector('img');   // phone screens keep their own shape (app screenshots and Figma exports differ)
+      lbImg.style.aspectRatio = (btn.closest('.screens.phone') && thumb && thumb.naturalWidth) ? thumb.naturalWidth + ' / ' + thumb.naturalHeight : '';
       lbImg.src = btn.dataset.zoom || btn.dataset.cert;
       lbImg.alt = btn.dataset.alt || ('Certificate: ' + btn.dataset.title);
       lbTitle.textContent = (set.length > 1 ? (pos + 1) + ' of ' + set.length + ' · ' : '') + btn.dataset.title.replace('&amp;', '&');
