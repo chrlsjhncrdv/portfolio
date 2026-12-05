@@ -1315,3 +1315,36 @@ main:has(> .contact-page) { display: flex; flex-direction: column; }
   border-radius: 3px; box-shadow: 0 2px 4px rgba(5, 46, 22, .1), 0 18px 34px -16px rgba(5, 46, 22, .45); }
 @media (max-width: 640px) { .cert-btn.cert-tall { --pad: 1rem; } }
 dialog.lightbox.is-portrait .lb-hint { display: none !important; }
+
+/* SUS questionnaire with the average score for each statement (Kagatify) */
+.sus-key { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin: .9rem 0 .7rem; font-size: var(--t-xs); color: var(--muted); }
+.sus-key .k { display: inline-flex; align-items: center; gap: .4rem; }
+.sus-key .k::before { content: ""; width: .7rem; height: .7rem; border-radius: 3px; background: var(--green); }
+.sus-key .k.neg::before { background: #D97706; }
+.sus { list-style: none; margin: 0; padding: 0; border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; background: var(--paper); }
+.sus li { display: grid; grid-template-columns: 1.6rem minmax(0, 1fr) minmax(90px, 26%) 2.8rem; gap: .5rem .9rem; align-items: center; padding: .75rem 1rem; border-top: 1px solid var(--line); }
+.sus li:first-child { border-top: 0; }
+.sus li:nth-child(even) { background: #FAFBFA; }
+.sus .n { font-family: var(--f-mono); font-size: .75rem; font-weight: 500; color: var(--teal-text); }
+.sus .s { font-size: .9rem; line-height: 1.45; }
+.sus .bar { height: 8px; border-radius: 999px; background: #E5E7EB; overflow: hidden; }
+.sus .bar i { display: block; height: 100%; border-radius: inherit; background: var(--green); }
+.sus li.neg .bar i { background: #D97706; }
+.sus b { text-align: right; font-size: .9rem; font-variant-numeric: tabular-nums; color: var(--green-deep); }
+.sus li.neg b { color: #B45309; }
+@media (max-width: 640px) {
+  .sus li { grid-template-columns: 1.4rem minmax(0, 1fr) 2.6rem; grid-template-areas: "n s v" ". bar bar"; padding: .7rem .8rem; gap: .45rem .6rem; }
+  .sus .n { grid-area: n; align-self: start; padding-top: .15rem; } .sus .s { grid-area: s; font-size: .86rem; } .sus .bar { grid-area: bar; } .sus b { grid-area: v; align-self: start; }
+}
+
+/* Project hero: a team photo, like a printed print (Kagatify) */
+.proj-art.photo { aspect-ratio: auto; display: grid; place-items: center; padding: 1rem 0; }
+.team-photo { margin: 0; width: 94%; background: #fff; padding: .7rem .7rem 0; border-radius: 8px; rotate: -2deg;
+  box-shadow: 0 2px 6px rgba(5, 46, 22, .08), 0 30px 54px -30px rgba(5, 46, 22, .55); animation: art-in .9s .1s var(--ease-out) backwards; transition: rotate .45s var(--ease-out), translate .45s var(--ease-out); }
+.team-photo img { display: block; width: 100%; height: auto; border-radius: 4px; }
+.team-photo figcaption { padding: .65rem 0 .8rem; text-align: center; font-family: var(--f-mono); font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; color: var(--teal-text); }
+@media (hover: hover) { .proj-art.photo:hover .team-photo { rotate: 0deg; translate: 0 -4px; } }
+@media (max-width: 640px) { .team-photo { width: 95%; padding: .5rem .5rem 0; rotate: -1.5deg; } .team-photo figcaption { font-size: .64rem; padding: .5rem 0 .6rem; } }
+/* The team photo inside the page (Kagatify), straight and full width */
+.proj-section .team-photo { width: 100%; max-width: 760px; rotate: 0deg; animation: none; box-shadow: 0 1px 3px rgba(5, 46, 22, .08), 0 18px 36px -24px rgba(5, 46, 22, .4); border: 1px solid var(--line); }
+@media (hover: hover) { .proj-section .team-photo:hover { translate: none; } }
