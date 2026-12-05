@@ -266,6 +266,34 @@
     }, { passive: true });
     document.getElementById('lb-close').addEventListener('click', function () { lb.close(); });
     lb.addEventListener('click', function (e) { if (e.target === lb) lb.close(); });
+    // Full screen on phones: hides the browser bars, and turns a wide picture sideways where the phone allows it
+    var lbFull = document.getElementById('lb-full'), lbBox = lb.querySelector('.lb-inner');
+    var reqFull = lbBox && (lbBox.requestFullscreen || lbBox.webkitRequestFullscreen);
+    var fullEl = function () { return document.fullscreenElement || document.webkitFullscreenElement; };
+    var exitFull = function () {
+      if (fullEl()) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+      try { screen.orientation.unlock(); } catch (err) {}
+    };
+    if (lbFull && reqFull && (document.fullscreenEnabled || document.webkitFullscreenEnabled) && window.matchMedia('(pointer: coarse)').matches) {
+      lbFull.hidden = false;
+      lbFull.addEventListener('click', function () {
+        if (fullEl()) { exitFull(); return; }
+        var wide = lbImg.naturalWidth > lbImg.naturalHeight;
+        var p = reqFull.call(lbBox, { navigationUI: 'hide' });
+        if (p && p.then) p.then(function () {
+          if (wide && screen.orientation && screen.orientation.lock) screen.orientation.lock('landscape').catch(function () {});
+        }).catch(function () {});
+      });
+      var onFull = function () {
+        var on = !!fullEl();
+        lb.classList.toggle('is-full', on);
+        lbFull.setAttribute('aria-label', on ? 'Exit full screen' : 'Full screen');
+        if (!on) { try { screen.orientation.unlock(); } catch (err) {} }
+      };
+      document.addEventListener('fullscreenchange', onFull);
+      document.addEventListener('webkitfullscreenchange', onFull);
+      lb.addEventListener('close', exitFull);
+    }
   }
 
   // Desktop screenshots: thumbnails switch the large view; the large view opens the lightbox
