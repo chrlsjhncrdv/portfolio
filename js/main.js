@@ -221,6 +221,8 @@
       lbTitle.textContent = (set.length > 1 ? (pos + 1) + ' of ' + set.length + ' · ' : '') + btn.dataset.title.replace('&amp;', '&');
       if (owner) owner.dispatchEvent(new CustomEvent('lb-pos', { detail: pos }));
     }
+    // tall pictures (portrait certificates) don't get the "turn your phone sideways" hint
+    lbImg.addEventListener('load', function () { lb.classList.toggle('is-portrait', lbImg.naturalHeight > lbImg.naturalWidth); });
     function step(d) {
       if (set.length < 2) return;
       pos = (pos + d + set.length) % set.length;

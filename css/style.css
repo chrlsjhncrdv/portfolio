@@ -1308,3 +1308,10 @@ main:has(> .contact-page) { display: flex; flex-direction: column; }
 .is-full .lb-full .fs-out { display: inline; }
 .lb-inner:fullscreen { width: 100%; height: 100%; background: #06120B; color: #fff; }
 .lb-inner:fullscreen::backdrop { background: #06120B; }
+
+/* Award card with a portrait certificate: the whole certificate shows on a soft mint backdrop */
+.cert-btn.cert-tall { --pad: 1.4rem; aspect-ratio: 1 / 1; background: radial-gradient(closest-side, #E3F6EA, var(--mint)); }
+.cert-btn.cert-tall img { position: absolute; inset: var(--pad) 0; margin: auto; width: auto; height: calc(100% - 2 * var(--pad)); max-width: calc(100% - 2 * var(--pad)); aspect-ratio: auto; object-fit: contain;
+  border-radius: 3px; box-shadow: 0 2px 4px rgba(5, 46, 22, .1), 0 18px 34px -16px rgba(5, 46, 22, .45); }
+@media (max-width: 640px) { .cert-btn.cert-tall { --pad: 1rem; } }
+dialog.lightbox.is-portrait .lb-hint { display: none !important; }
