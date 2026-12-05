@@ -212,12 +212,37 @@
     var lbTitle = document.getElementById('lb-title');
     var lbPrev = document.getElementById('lb-prev'), lbNext = document.getElementById('lb-next');
     var set = [], pos = 0, owner = null;
+    // Scrolling phone screens: a phone-shaped frame the long screen scrolls inside, with the app's tab bar pinned at the bottom
+    var lbPhone = document.getElementById('lb-phone'), lbScroller = document.getElementById('lb-scroller');
+    var lbLong = document.getElementById('lb-long'), lbBar = document.getElementById('lb-bar'), lbCue = document.getElementById('lb-cue');
+    function placeCue() { if (lbCue && lbBar) lbCue.style.bottom = (lbBar.hidden ? 14 : lbBar.offsetHeight + 12) + 'px'; }
     function show(btn) {
-      lb.classList.toggle('tall', !!btn.closest('.screens.phone'));
+      var scroll = lbPhone ? btn.dataset.scroll : null;
+      lb.classList.toggle('scrolling', !!scroll);
+      lb.classList.toggle('tall', !scroll && !!btn.closest('.screens.phone'));
+      if (lbPhone) lbPhone.hidden = !scroll;
+      lbImg.hidden = !!scroll;
+      if (scroll) {
+        var wh = scroll.split('/');
+        lbLong.removeAttribute('src');
+        lbLong.style.aspectRatio = scroll;
+        lbLong.src = btn.dataset.zoom; lbLong.alt = btn.dataset.alt || '';
+        var fits = parseFloat(wh[1]) / parseFloat(wh[0]) <= 812 / 375 * 1.04;
+        lbPhone.classList.toggle('fits', fits);
+        lbPhone.style.aspectRatio = fits ? scroll : '';   // a screen that fits gets a frame of its own shape; long screens scroll in a 375 x 812 frame
+        lbPhone.classList.remove('scrolled');
+        lbPhone.classList.toggle('has-bar', !!btn.dataset.tabbar);
+        lbBar.hidden = !btn.dataset.tabbar;
+        if (btn.dataset.tabbar) lbBar.src = btn.dataset.tabbar;
+        lbScroller.scrollTop = 0;
+        requestAnimationFrame(placeCue);
+      }
       var thumb = btn.querySelector('img');   // phone screens keep their own shape (app screenshots and Figma exports differ)
-      lbImg.style.aspectRatio = (btn.closest('.screens.phone') && thumb && thumb.naturalWidth) ? thumb.naturalWidth + ' / ' + thumb.naturalHeight : '';
-      lbImg.src = btn.dataset.zoom || btn.dataset.cert;
-      lbImg.alt = btn.dataset.alt || ('Certificate: ' + btn.dataset.title);
+      lbImg.style.aspectRatio = (!scroll && btn.closest('.screens.phone') && thumb && thumb.naturalWidth) ? thumb.naturalWidth + ' / ' + thumb.naturalHeight : '';
+      if (!scroll) {
+        lbImg.src = btn.dataset.zoom || btn.dataset.cert;
+        lbImg.alt = btn.dataset.alt || ('Certificate: ' + btn.dataset.title);
+      }
       lbTitle.textContent = (set.length > 1 ? (pos + 1) + ' of ' + set.length + ' · ' : '') + btn.dataset.title.replace('&amp;', '&');
       if (owner) owner.dispatchEvent(new CustomEvent('lb-pos', { detail: pos }));
     }
@@ -233,6 +258,7 @@
       lbPrev.hidden = lbNext.hidden = set.length < 2;
       show(set[pos]);
       if (typeof lb.showModal === 'function') lb.showModal();
+      if (lb.classList.contains('scrolling')) { lbScroller.focus({ preventScroll: true }); placeCue(); }   // wheel, arrow keys, and Page Down scroll the screen
     };
     document.querySelectorAll('[data-cert], .screens [data-zoom]').forEach(function (btn) {
       btn.addEventListener('click', function () {
@@ -266,6 +292,23 @@
       if (dy > 90 && dy > Math.abs(dx)) lb.close();
       else if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) step(dx < 0 ? 1 : -1);
     }, { passive: true });
+    if (lbPhone) {
+      lbScroller.addEventListener('scroll', function () { if (lbScroller.scrollTop > 24) lbPhone.classList.add('scrolled'); }, { passive: true });
+      lbBar.addEventListener('load', placeCue);
+      window.addEventListener('resize', placeCue);
+      // touch: swipe up and down scrolls the screen (native); swipe left or right changes screens; swipe down at the very top closes
+      var px = null, py = null, pTop = 0;
+      lbScroller.addEventListener('touchstart', function (e) {
+        if (e.touches.length > 1) { px = py = null; return; }
+        px = e.touches[0].clientX; py = e.touches[0].clientY; pTop = lbScroller.scrollTop;
+      }, { passive: true });
+      lbScroller.addEventListener('touchend', function (e) {
+        if (px === null) return;
+        var dx = e.changedTouches[0].clientX - px, dy = e.changedTouches[0].clientY - py; px = py = null;
+        if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.4) step(dx < 0 ? 1 : -1);
+        else if (pTop <= 0 && lbScroller.scrollTop <= 0 && dy > 110 && dy > Math.abs(dx) * 1.4) lb.close();
+      }, { passive: true });
+    }
     document.getElementById('lb-close').addEventListener('click', function () { lb.close(); });
     lb.addEventListener('click', function (e) { if (e.target === lb) lb.close(); });
     // Full screen on phones: hides the browser bars, and turns a wide picture sideways where the phone allows it
@@ -280,7 +323,7 @@
       lbFull.hidden = false;
       lbFull.addEventListener('click', function () {
         if (fullEl()) { exitFull(); return; }
-        var wide = lbImg.naturalWidth > lbImg.naturalHeight;
+        var wide = !lb.classList.contains('scrolling') && lbImg.naturalWidth > lbImg.naturalHeight;
         var p = reqFull.call(lbBox, { navigationUI: 'hide' });
         if (p && p.then) p.then(function () {
           if (wide && screen.orientation && screen.orientation.lock) screen.orientation.lock('landscape').catch(function () {});
