@@ -1210,3 +1210,63 @@ main:has(> .contact-page) { display: flex; flex-direction: column; }
   .swatches li { padding: .7rem; grid-template-columns: 36px minmax(0, 1fr); }
   .swatches .sw { width: 36px; height: 36px; }
 }
+
+/* ---------- Flora: source study card ---------- */
+.source-card { display: grid; gap: .4rem; justify-items: start; padding: 1.1rem 1.2rem 1.2rem; border: 1px solid var(--line-green); border-left: 4px solid var(--green); border-radius: var(--r); background: var(--mint); }
+.source-card b { font-family: var(--f-display); font-size: 1.05rem; font-weight: 700; line-height: 1.35; max-width: 60ch; }
+.source-meta { font-size: var(--t-sm); color: #374151; line-height: 1.5; }
+.source-note { font-size: var(--t-sm); color: var(--green-deep); font-weight: 600; }
+.source-links { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.1rem; margin-top: .35rem; }
+.source-links .btn { background: var(--paper); padding: .7rem 1rem; }
+.source-links .sec-link { font-family: var(--f-mono); font-size: .75rem; font-weight: 500; }
+
+/* ---------- Flora: tools I used ---------- */
+.tool-group { display: grid; gap: .55rem; }
+.tools { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(215px, 1fr)); gap: .6rem; }
+.tools li { display: grid; grid-template-columns: 40px minmax(0, 1fr); grid-template-areas: "logo name" "logo use"; column-gap: .8rem; row-gap: .05rem; align-items: center;
+  padding: .7rem .8rem; border: 1px solid var(--line); border-radius: var(--r-sm); background: var(--paper); min-width: 0; transition: border-color .2s; }
+.tools li:hover { border-color: var(--line-green); }
+.tool-logo { grid-area: logo; width: 40px; height: 40px; display: grid; place-items: center; border-radius: 10px; background: #F8FAF9; border: 1px solid var(--line); overflow: hidden; }
+.tool-logo img { width: 28px; height: 28px; object-fit: contain; }
+.tool-logo .mono { font-family: var(--f-display); font-weight: 800; font-size: .8rem; letter-spacing: -.02em; color: var(--green-deep); }
+.tools b { grid-area: name; font-size: .92rem; font-weight: 600; line-height: 1.3; }
+.tools li > span:last-child { grid-area: use; font-size: var(--t-xs); color: var(--muted); line-height: 1.4; }
+@media (max-width: 640px) {
+  .tools { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
+  .tools li { grid-template-columns: 1fr; grid-template-areas: "logo" "name" "use"; row-gap: .3rem; align-items: start; align-content: start; padding: .75rem; }
+  .tool-logo { width: 36px; height: 36px; }
+  .tool-logo img { width: 24px; height: 24px; }
+  .source-card { padding: 1rem; }
+}
+
+/* ---- Personal logo: no background tile; a light version sits on the dark footer ---- */
+.brand-mark { width: 40px; height: 40px; background: none; border: 0; border-radius: 0; overflow: visible; padding: 0; }
+.brand-mark img { width: 100%; height: 100%; display: block; }
+.brand:hover .brand-mark { background: none; }
+.foot-brand { grid-template-columns: auto minmax(0, 1fr); column-gap: .85rem; align-items: center; justify-content: start; }
+.foot-brand b, .foot-brand > span:not(.foot-mark) { grid-column: 2; }
+.foot-mark { grid-row: 1 / span 2; width: 44px; height: 44px; }
+.foot-mark img { width: 100%; height: 100%; display: block; }
+@media (max-width: 640px) {
+  .brand-mark { width: 34px; height: 34px; }
+  .foot-mark { width: 38px; height: 38px; }
+}
+
+/* ---- Decks with other shapes, e.g. 16:9 brand guideline pages ---- */
+.deck-img, .deck-thumb img { aspect-ratio: var(--deck-ar, 1440 / 743); }
+
+/* ---- Project hero: a stack of slides (Flora Logo) ---- */
+.ha-slide { transition: translate .45s var(--ease-out), rotate .45s var(--ease-out); }
+.slides .ha-slide { width: 74%; }
+.slides .s1 { left: 0; top: 2%; rotate: -5deg; animation-delay: .25s; }
+.slides .s2 { left: auto; right: 0; top: 12%; rotate: 4deg; z-index: 1; animation-delay: .4s; }
+.slides .s3 { left: 10%; top: auto; bottom: 4%; width: 80%; z-index: 2; animation-delay: .1s; }
+@media (hover: hover) {
+  .slides:hover .s1 { translate: -10px -6px; rotate: -7deg; }
+  .slides:hover .s2 { translate: 10px -4px; rotate: 6deg; }
+  .slides:hover .s3 { translate: 0 -6px; }
+}
+
+/* Empty card cover until a project's screens arrive (Kagatify) */
+.cover-empty { position: absolute; inset: 0; display: grid; place-items: center; background: repeating-linear-gradient(135deg, var(--paper) 0 12px, #FAFAFA 12px 13px); }
+@media (max-width: 640px) { .cover-empty .cs-w { display: none; } }

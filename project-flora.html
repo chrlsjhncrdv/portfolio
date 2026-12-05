@@ -6,7 +6,8 @@
 <title>Flora · Charls John Cordova</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Flora: Identifies medicinal plants from a scanned leaf and shows their uses, conservation status, and a 3D model.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2315803D'/%3E%3Ctext x='16' y='20.5' text-anchor='middle' font-family='Arial,Helvetica,sans-serif' font-size='11.5' font-weight='800' letter-spacing='-.3' fill='%23fff'%3ECJC%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
@@ -23,7 +24,7 @@
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="index.html" aria-label="Charls John Cordova, home">
-      <span class="brand-mark" aria-hidden="true">CJC</span>
+      <span class="brand-mark" aria-hidden="true"><img src="assets/img/logo-mark.svg" alt="" width="36" height="36"></span>
       Charls John Cordova
     </a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" id="menu-btn">
@@ -72,6 +73,7 @@
         <a href="#models3d">3D models</a>
         <a href="#model">Model scores</a>
         <a href="#build">How it was built</a>
+        <a href="#tools">Tools</a>
         <a href="#testing">Testing</a>
         <a href="#recognition">Recognition</a>
         <a href="#next">What's next</a>
@@ -86,13 +88,13 @@
           <span class="tag">Overview</span>
           <dl class="facts">
           <div class="fact wide"><dt>Role</dt><dd>Sole developer and UI/UX designer</dd></div>
-          <div class="fact wide"><dt>Team</dt><dd>Lubi-Lubi Crew<ul class="team-list"><li><b>Charls John C. Cordova</b><span>Developer and UI/UX designer</span></li><li><b>Jose Greg Dojelo</b><span>Research paper</span></li><li><b>Earl Francis Puerta Salvo</b><span>Data lead</span></li><li><b>Melchizedek Palmes Zamudio</b><span>Documentation lead</span></li></ul></dd></div>
+          <div class="fact wide"><dt>Team</dt><dd>Lubi-Lubi Crew<ul class="team-list"><li><b>Charls John C. Cordova</b><span>Developer and UI/UX designer</span></li><li><b>Jose Greg Dojello Picaso</b><span>Research paper</span></li><li><b>Earl Francis Puerta Salvo</b><span>Data lead</span></li><li><b>Melchizedek Palmes Zamudio</b><span>Documentation lead</span></li></ul></dd></div>
           <div class="fact"><dt>Adviser</dt><dd>Charles Jamer</dd></div>
           <div class="fact"><dt>Timeline</dt><dd>August – November 2026</dd></div>
           <div class="fact wide"><dt>Parts</dt><dd>Mobile app (Android) and admin desktop app</dd></div>
           <div class="fact wide"><dt>Status</dt><dd>Completed and defended</dd></div>
           </dl>
-          <div class="chips"><span class="chip green">Flutter</span><span class="chip green">Dart</span><span class="chip green">Kotlin</span><span class="chip green">YOLO26</span><span class="chip green">TensorFlow Lite</span><span class="chip green">Supabase</span><span class="chip green">ARCore</span><span class="chip green">SceneView</span><span class="chip green">Blender (Python)</span><span class="chip green">Figma</span></div>
+          <div class="chips"><span class="chip green">Flutter</span><span class="chip green">Dart</span><span class="chip green">Kotlin</span><span class="chip green">YOLO26</span><span class="chip green">TensorFlow Lite</span><span class="chip green">Roboflow</span><span class="chip green">Google Colab</span><span class="chip green">Supabase</span><span class="chip green">ARCore</span><span class="chip green">SceneView</span><span class="chip green">Blender (Python)</span><span class="chip green">Figma</span></div>
         </div>
         <div class="get-app">
           <span class="tag">Get the app</span>
@@ -106,7 +108,14 @@
         <section class="proj-section" id="overview" aria-labelledby="overview-h">
           <h2 id="overview-h">What Flora does</h2>
           <p>In the Partido District, medicinal plants are still part of everyday healing, much of it passed down through albularyo (folk healer) practice. Flora makes that knowledge easier to reach. Point the camera at a leaf, and the app identifies the plant, explains its medicinal uses, and shows whether it is protected.</p>
-          <p>The plant information is validated against a 2020 journal paper on albularyo folk healing in the area, and conservation status follows DENR DAO 2026-20.</p>
+          <p>The plant information comes from a 2020 study of albularyo folk healing in the Partido District, which documents 27 medicinal plants. Flora's library includes all 27. For the machine learning part of our capstone, we focused on 10 of them: these are the plants Flora can identify from a photo, and each one has a 3D model. Conservation status follows DENR DAO 2026-20.</p>
+          <div class="source-card">
+            <span class="tag">Source study</span>
+            <b>Albularyo Folk Healing: Cultural Beliefs on Healthcare Management in Partido District, Camarines Sur, Philippines</b>
+            <span class="source-meta">Calyd T. Cerio · <i>JATI – Journal of Southeast Asian Studies</i>, Vol. 25, No. 1 (2020), pp. 210–237</span>
+            <span class="source-note">Dr. Cerio also tested Flora as one of our faculty stakeholders.</span>
+            <div class="source-links"><a class="btn btn-ghost" href="https://www.researchgate.net/publication/342674455_ALBULARYO_FOLK_HEALING_CULTURAL_BELIEFS_ON_HEALTHCARE_MANAGEMENT_IN_PARTIDO_DISTRICT_CAMARINES_SUR_PHILIPPINES" target="_blank" rel="noopener">Read on ResearchGate <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="sec-link" href="https://doi.org/10.22452/jati.vol25no1.11" target="_blank" rel="noopener">DOI: 10.22452/jati.vol25no1.11 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+          </div>
         </section>
         <section class="proj-section" id="parts" aria-labelledby="parts-h">
           <h2 id="parts-h">Parts of the system</h2>
@@ -117,7 +126,7 @@
               <span class="tag">For students, researchers, and anyone curious about medicinal plants</span>
               <p>The app people use in the field. Point the camera at a leaf, and Flora detects the plant on the phone itself, then opens its page with medicinal uses, the parts used, conservation status, and a 3D model.</p>
             </div>
-            <ul class="feat-list"><li><b>Leaf scanning</b><span>An on-device object detection model (TensorFlow Lite) finds and names the plant in the camera view.</span></li><li><b>Plant information</b><span>Traditional medicinal uses, the illnesses each plant treats, and the parts used.</span></li><li><b>Conservation status</b><span>Six status categories based on DENR DAO 2026-20.</span></li><li><b>3D plant models</b><span>Rotate each plant and tap a part like Leaves or Roots to zoom the camera to it.</span></li><li><b>AR view</b><span>Place the plant's 3D model on the floor through the camera, then take a photo or record a video.</span></li><li><b>Automatic updates</b><span>New plant data syncs from Supabase, and a new detection model downloads the next time the camera opens.</span></li></ul>
+            <ul class="feat-list"><li><b>Leaf scanning</b><span>An on-device object detection model (TensorFlow Lite) finds and names the plant in the camera view.</span></li><li><b>Plant library</b><span>All 27 plants from the source study, with their traditional medicinal uses, the illnesses each one treats, and the parts used.</span></li><li><b>Conservation status</b><span>Six status categories based on DENR DAO 2026-20.</span></li><li><b>3D plant models</b><span>Rotate each of the 10 scannable plants and tap a part like Leaves or Roots to zoom the camera to it.</span></li><li><b>AR view</b><span>Place the plant's 3D model on the floor through the camera, then take a photo or record a video.</span></li><li><b>Automatic updates</b><span>New plant data syncs from Supabase, and a new detection model downloads the next time the camera opens.</span></li></ul>
             <div class="ppanel-row"><span class="mini-label">Built with</span><div class="chips"><span class="chip green">Flutter</span><span class="chip green">Dart</span><span class="chip green">TensorFlow Lite</span><span class="chip green">Supabase</span><span class="chip green">model_viewer_plus</span><span class="chip green">Kotlin</span><span class="chip green">ARCore</span><span class="chip green">SceneView</span></div></div>
             <div class="ppanel-row"><span class="mini-label">Screens</span><span class="hint"><span class="h-mouse">8 screens · select one to enlarge</span><span class="h-touch">8 screens · swipe, tap to enlarge</span></span></div>
             <div class="screens phone" data-gallery style="--ar: 720 / 1449">
@@ -163,7 +172,7 @@
             <ul class="feat-list"><li><b>Sign-in</b><span>Only active admins can sign in, with email and password through Supabase.</span></li><li><b>Dashboard</b><span>Totals for species, species missing a photo, the current detection model version, and active admins, plus recent updates and missing-photo warnings.</span></li><li><b>Species</b><span>Add and edit each plant: names, conservation status, medicinal use, illnesses treated, parts used, growth form, photo, 3D model (.glb), and detector class. Deactivate or restore a species. A checklist shows what each entry is missing.</span></li><li><b>3D framing</b><span>Set each model's default camera view, its zoom limit, and a camera view for every plant part.</span></li><li><b>Model release</b><span>Upload a new detection model (.tflite) with release notes, publish it as a new version, see the history, and roll back.</span></li><li><b>Admins</b><span>See everyone who can make changes, set their role (Admin or Editor), rename them, and deactivate or reactivate their accounts.</span></li></ul>
             <div class="ppanel-row"><span class="mini-label">Built with</span><div class="chips"><span class="chip green">Flutter (desktop)</span><span class="chip green">Dart</span><span class="chip green">Supabase</span></div></div>
             <div class="ppanel-row"><span class="mini-label">Screens</span><span class="hint"><span class="h-mouse">10 screens · select the large view to enlarge</span><span class="h-touch">10 screens · swipe, tap to enlarge</span></span></div>
-            <div class="deck" data-deck>
+            <div class="deck" data-deck style="--deck-ar: 1440 / 743">
               <figure class="deck-stage">
                 <button type="button" class="deck-main"><img class="deck-img" src="assets/img/flora/admin/01-sign-in.webp" alt="Flora Admin sign-in screen with email and password fields" width="1440" height="743" loading="lazy" decoding="async"></button>
                 <figcaption><span class="num">01</span><b>Sign-in</b><span>Only Flora team admins can sign in.</span></figcaption>
@@ -196,6 +205,7 @@
         </section>
         <section class="proj-section" id="plants" aria-labelledby="plants-h">
           <h2 id="plants-h">Plants Flora identifies</h2>
+          <p>Flora's library includes all 27 plants from the study. These 10 can be identified by scanning, and each has a 3D model.</p>
           <div class="herbarium inline">
             <div class="herbarium-head"><h3>10 medicinal plants</h3><small>Status ref. DENR DAO 2026-20</small></div>
             <ul class="specimens">
@@ -215,7 +225,7 @@
         </section>
         <section class="proj-section" id="models3d" aria-labelledby="models3d-h">
           <h2 id="models3d-h">3D plant models</h2>
-          <p>Every plant in Flora has a 3D model. Users can rotate it, tap a part like Leaves or Roots to zoom to it, and place it in their space with AR. I built all 10 models with Python scripts in Blender.</p>
+          <p>Each of the 10 plants Flora can identify has a 3D model. Users can rotate it, tap a part like Leaves or Roots to zoom to it, and place it in their space with AR. I built all 10 models with Python scripts in Blender.</p>
           <a class="link-card" href="project-flora-3d.html">
             <span class="link-card-cover"><svg viewBox="0 0 400 250" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
           <defs><radialGradient id="g3d" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#0E4A2A"/><stop offset="1" stop-color="#052E16"/></radialGradient></defs>
@@ -273,7 +283,7 @@
         <section class="proj-section" id="build" aria-labelledby="build-h">
           <h2 id="build-h">How it was built</h2>
           <ul class="steps">
-            <li><b>Design</b><span>I designed the screens for both apps in Figma. See <a href="project-flora-ux.html">Flora UI/UX Design</a>.</span></li>
+            <li><b>Design</b><span>I designed the screens for both apps in Figma. See <a href="project-flora-ux.html">Flora UI/UX Design</a>. I also designed Flora's logo and brand guidelines. See <a href="project-flora-logo.html">Flora Logo</a>.</span></li>
             <li><b>Detection model</b><span>I collected 3,200 photos, trained a YOLO26 object detection model, and exported it to TensorFlow Lite so it runs on the phone.</span></li>
             <li><b>Mobile app</b><span>Built in Flutter and Dart, with the camera scanning flow, plant pages, and a 3D viewer using model_viewer_plus.</span></li>
             <li><b>AR</b><span>A native Kotlin screen using ARCore and SceneView finds the floor and pins the plant's .glb model in place, with Jetpack Compose controls. Flutter opens it through a platform channel. If it can't start, Flora falls back to Chrome's WebXR, then Google Scene Viewer.</span></li>
@@ -281,6 +291,16 @@
             <li><b>Admin desktop app</b><span>Built in Flutter for desktop, so admins can manage content and release new detection models without updating the app.</span></li>
             <li><b>3D models</b><span>Python scripts in Blender (bpy) build each plant's geometry, add materials and textures, and export it as .glb. See <a href="project-flora-3d.html">Flora 3D Plant Models</a>.</span></li>
           </ul>
+        </section>
+        <section class="proj-section" id="tools" aria-labelledby="tools-h">
+          <h2 id="tools-h">Tools I used</h2>
+          <p>Every tool I used to build Flora, from the first screen design to the released app.</p>
+          <div class="tool-group"><span class="tag">Design</span><ul class="tools"><li><span class="tool-logo" aria-hidden="true"><img src="assets/img/tools/figma.svg" alt="" width="40" height="40" loading="lazy"></span><b>Figma</b><span>Screen designs for both apps</span></li><li><span class="tool-logo" aria-hidden="true"><img src="assets/img/tools/figma-make.svg" alt="" width="40" height="40" loading="lazy"></span><b>Figma Make</b><span>Screen designs and prototypes</span></li></ul></div>
+          <div class="tool-group"><span class="tag">Dataset and detection model</span><ul class="tools"><li><span class="tool-logo" aria-hidden="true"><img src="assets/img/tools/roboflow.png" alt="" width="40" height="40" loading="lazy"></span><b>Roboflow</b><span>Annotating the 3,200 plant photos</span></li><li><span class="tool-logo" aria-hidden="true"><img src="assets/img/tools/google-colab.svg" alt="" width="40" height="40" loading="lazy"></span><b>Google Colab</b><span>Training the model in the cloud</span></li><li><span class="tool-logo" aria-hidden="true"><img src="assets/img/tools/ultralytics.png" alt="" width="40" height="40" loading="lazy"></span><b>Ultralytics YOLO26</b><span>The plant detection model</span></li><li><span class="tool-logo" aria-hidden="true"><img src="assets/img/tools/tensorflow-lite.png" alt="" width="40" height="40" loading="lazy"></span><b>TensorFlow Lite</b><span>Running the model on the phone</span></li></ul></div>
+          <div class="tool-group"><span class="tag">Mobile and desktop apps</span><ul class="tools"><li><span class="tool-logo" aria-hidden="true"><img src="assets/img/tools/flutter.png" alt="" width="40" height="40" loading="lazy"></span><b>Flutter</b><span>Mobile app and admin desktop app</span></li><li><span class="tool-logo" aria-hidden="true"><img src="assets/img/tools/dart.png" alt="" width="40" height="40" loading="lazy"></span><b>Dart</b><span>Programming language of both apps</span></li><li><span class="tool-logo" aria-hidden="true"><img src="assets/img/tools/kotlin.svg" alt="" width="40" height="40" loading="lazy"></span><b>Kotlin</b><span>Native AR screen</span></li><li><span class="tool-logo" aria-hidden="true"><img src="assets/img/tools/jetpack-compose.svg" alt="" width="40" height="40" loading="lazy"></span><b>Jetpack Compose</b><span>Controls on the AR screen</span></li><li><span class="tool-logo" aria-hidden="true"><img src="assets/img/tools/arcore.svg" alt="" width="40" height="40" loading="lazy"></span><b>ARCore</b><span>Finding the floor and tracking in AR</span></li><li><span class="tool-logo" aria-hidden="true"><img src="assets/img/tools/sceneview.svg" alt="" width="40" height="40" loading="lazy"></span><b>SceneView</b><span>Showing the 3D model in AR</span></li></ul></div>
+          <div class="tool-group"><span class="tag">Backend</span><ul class="tools"><li><span class="tool-logo" aria-hidden="true"><img src="assets/img/tools/supabase.png" alt="" width="40" height="40" loading="lazy"></span><b>Supabase</b><span>Database, sign-in, and file storage</span></li></ul></div>
+          <div class="tool-group"><span class="tag">3D models</span><ul class="tools"><li><span class="tool-logo" aria-hidden="true"><img src="assets/img/tools/blender.png" alt="" width="40" height="40" loading="lazy"></span><b>Blender</b><span>Building the 3D plant models</span></li><li><span class="tool-logo" aria-hidden="true"><img src="assets/img/tools/python.svg" alt="" width="40" height="40" loading="lazy"></span><b>Python</b><span>Scripts that generate each model</span></li></ul></div>
+          <div class="tool-group"><span class="tag">Development</span><ul class="tools"><li><span class="tool-logo" aria-hidden="true"><img src="assets/img/tools/vs-code.svg" alt="" width="40" height="40" loading="lazy"></span><b>VS Code</b><span>Writing the code</span></li><li><span class="tool-logo" aria-hidden="true"><img src="assets/img/tools/github.svg" alt="" width="40" height="40" loading="lazy"></span><b>GitHub</b><span>Publishing the APK through Releases</span></li><li><span class="tool-logo" aria-hidden="true"><img src="assets/img/tools/claude.svg" alt="" width="40" height="40" loading="lazy"></span><b>Claude</b><span>AI assistant</span></li></ul></div>
         </section>
         <section class="proj-section" id="testing" aria-labelledby="testing-h">
           <h2 id="testing-h">Testing and evaluation</h2>
@@ -316,7 +336,7 @@
             <li><b>Leah Erica B. Ignao, PhD</b><span>Dean, College of Science</span></li>
             <li><b>Dr. Darwin A. Garbeles</b><span>Department Chair, Biological Science Department</span></li>
             <li><b>Karen Eyre Moshie O. Artiaga</b><span>Museum Curator and Assistant Professor, College of Science</span></li>
-            <li><b>Dr. Calyd T. Cerio</b><span>Faculty, College of Agribusiness and Community Development</span></li>
+            <li><b>Dr. Calyd T. Cerio</b><span>Faculty, College of Agribusiness and Community Development · Author of the source study</span></li>
             <li><b>Darwin P. Plaza</b><span>Faculty, College of Education</span></li>
           </ul>
         </section>
@@ -338,7 +358,7 @@
 
   <section class="proj-pager" aria-label="More projects">
     <div class="wrap">
-      <a class="pager-card" href="project-flora-ux.html"><span class="tag"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m0 0 6 6m-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Previous project</span><b>Flora UI/UX Design</b><span>Part of Flora</span></a>
+      <a class="pager-card" href="project-kagatify.html"><span class="tag"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m0 0 6 6m-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Previous project</span><b>Kagatify</b><span>3rd-year project</span></a>
       <a class="pager-all" href="work.html">All projects</a>
       <a class="pager-card next" href="project-flora-3d.html"><span class="tag">Next project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Flora 3D Plant Models</b><span>Part of Flora</span></a>
     </div>
@@ -348,6 +368,7 @@
 <footer class="site-footer">
   <div class="wrap">
     <div class="foot-brand">
+      <span class="foot-mark" aria-hidden="true"><img src="assets/img/logo-mark-light.svg" alt="" width="44" height="44" loading="lazy"></span>
       <b>Charls John C. Cordova</b>
       <span>Web &amp; mobile developer · UI/UX designer</span>
     </div>
