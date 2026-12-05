@@ -19,7 +19,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500&display=swap">
 <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body data-palette="kagatify">
 
 <header class="site-header">
   <div class="wrap">
@@ -41,7 +41,7 @@
 </header>
 
 <main>
-  <section class="proj-head">
+  <section class="proj-head has-art">
     <div class="wrap">
       <div class="proj-top">
         <a class="back-link" href="work.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m0 0 6 6m-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> All projects</a>
@@ -49,10 +49,14 @@
       </div>
       <div class="proj-intro">
         <div class="proj-tags"><span>UI/UX design</span><span>HCI 2 final project</span></div>
-        <h1>Kagatify</h1><p class="proj-acronym">Your Trusted Partner in Rabies Prevention</p>
+        <h1>Kagati<span class="fy">fy</span></h1><p class="proj-acronym">Your Trusted Partner in Rabies Prevention</p>
         <p class="proj-sub">An animal bite clinic locator and vaccination management mobile app</p>
         <p class="proj-summary">People bitten by an animal in the rural areas of Camarines Sur often can't quickly find the nearest animal bite center, so vaccines get missed or delayed. Kagatify helps them find a clinic, book a visit, and follow their anti-rabies vaccine schedule. Our group of five designed it for HCI 2, then tested it with 50 students.</p>
         <ul class="proj-stats n4" aria-label="Highlights"><li><b>15</b><span>app screens designed</span></li><li><b>50</b><span>students tested it</span></li><li><b>66.2</b><span>SUS score, rated Good</span></li><li><b>28</b><span>day vaccine schedule it tracks</span></li></ul>
+      <div class="proj-links"><a class="btn btn-primary" href="https://www.figma.com/design/eIVBa8g951LftZi8DWlpzS/Kagatify?node-id=0-1" target="_blank" rel="noopener">Open in Figma <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      </div>
+      <div class="proj-art fan" role="img" aria-label="Kagatify screens: the clinic locator, the homepage, and the treatment plan" style="--ar: 375 / 812">
+        <div class="ha-phone p1"><img src="assets/img/kagatify/06-clinic-locator-top.webp" alt="" width="600" height="1299"></div><div class="ha-phone p2"><img src="assets/img/kagatify/05-home-top.webp" alt="" width="600" height="1299"></div><div class="ha-phone p3"><img src="assets/img/kagatify/09-treatment-plan-top.webp" alt="" width="600" height="1299"></div>
       </div>
     </div>
   </section>
@@ -64,6 +68,7 @@
         <a href="#overview">Overview</a>
         <a href="#designs">Screens</a>
         <a href="#features">Features</a>
+        <a href="#palette">Colors</a>
         <a href="#testing">Testing</a>
         <a href="#sus">SUS</a>
         <a href="#results">Results</a>
@@ -97,11 +102,77 @@
         </section>
         <section class="proj-section" id="designs" aria-labelledby="designs-h">
           <h2 id="designs-h">The screens</h2>
-          <p class="todo">The 15 screens will be added soon.</p>
+          <div class="ppanel-row"><span class="mini-label">Screens</span><span class="hint"><span class="h-mouse">15 screens · open one and scroll inside it to see the whole screen</span><span class="h-touch">15 screens · tap one, then swipe up to see the whole screen</span></span></div>
+            <div class="screens phone" data-gallery style="--ar: 375 / 812">
+              <figure class="screen">
+                <button type="button" class="screen-btn" data-zoom="assets/img/kagatify/01-login.webp" data-scroll="1125 / 2436" data-title="Login" data-alt="Kagatify login screen with a Continue with Google button and email and password fields"><img src="assets/img/kagatify/01-login-top.webp" alt="Kagatify login screen with a Continue with Google button and email and password fields" width="600" height="1299" loading="lazy" decoding="async"></button>
+                <figcaption><span class="num">01</span><b>Login</b><span>Sign in with Google, or with an email and password.</span></figcaption>
+              </figure>
+              <figure class="screen">
+                <button type="button" class="screen-btn" data-zoom="assets/img/kagatify/02-google.webp" data-scroll="1125 / 2436" data-title="Continue with Google" data-alt="Sign in with Google screen listing five Google accounts to choose from"><img src="assets/img/kagatify/02-google-top.webp" alt="Sign in with Google screen listing five Google accounts to choose from" width="600" height="1299" loading="lazy" decoding="async"></button>
+                <figcaption><span class="num">02</span><b>Continue with Google</b><span>Pick a Google account to sign in with.</span></figcaption>
+              </figure>
+              <figure class="screen">
+                <button type="button" class="screen-btn" data-zoom="assets/img/kagatify/03-forgot-password.webp" data-scroll="1125 / 2697" data-title="Forgot Password" data-alt="Forgot Password screen explaining the three reset steps, with an email field"><img src="assets/img/kagatify/03-forgot-password-top.webp" alt="Forgot Password screen explaining the three reset steps, with an email field" width="600" height="1299" loading="lazy" decoding="async"></button>
+                <figcaption><span class="num">03</span><b>Forgot Password</b><span>Three short steps to reset the password by email.</span></figcaption>
+              </figure>
+              <figure class="screen">
+                <button type="button" class="screen-btn" data-zoom="assets/img/kagatify/04-sign-up.webp" data-scroll="1125 / 3300" data-title="Sign Up" data-alt="Sign Up screen with name, email, and password fields and a terms checkbox"><img src="assets/img/kagatify/04-sign-up-top.webp" alt="Sign Up screen with name, email, and password fields and a terms checkbox" width="600" height="1299" loading="lazy" decoding="async"></button>
+                <figcaption><span class="num">04</span><b>Sign Up</b><span>Create an account with a name, email, and password.</span></figcaption>
+              </figure>
+              <figure class="screen">
+                <button type="button" class="screen-btn" data-zoom="assets/img/kagatify/05-home.webp" data-scroll="896 / 7890" data-tabbar="assets/img/kagatify/tabbar-home.webp" data-title="Homepage" data-alt="Kagatify homepage with an emergency help card, vaccination progress, quick access shortcuts, first aid steps, and services"><img src="assets/img/kagatify/05-home-top.webp" alt="Kagatify homepage with an emergency help card, vaccination progress, quick access shortcuts, first aid steps, and services" width="600" height="1299" loading="lazy" decoding="async"></button>
+                <figcaption><span class="num">05</span><b>Homepage</b><span>Emergency help, vaccine progress, quick access, first aid steps, and services.</span></figcaption>
+              </figure>
+              <figure class="screen">
+                <button type="button" class="screen-btn" data-zoom="assets/img/kagatify/06-clinic-locator.webp" data-scroll="1125 / 5031" data-title="Clinic Locator &amp; Booking" data-alt="Nearby Centers screen with a map and a list of four animal bite centers showing distance, waiting time, and Book Now buttons"><img src="assets/img/kagatify/06-clinic-locator-top.webp" alt="Nearby Centers screen with a map and a list of four animal bite centers showing distance, waiting time, and Book Now buttons" width="600" height="1299" loading="lazy" decoding="async"></button>
+                <figcaption><span class="num">06</span><b>Clinic Locator &amp; Booking</b><span>Nearby animal bite centers on a map, sorted by distance and waiting time.</span></figcaption>
+              </figure>
+              <figure class="screen">
+                <button type="button" class="screen-btn" data-zoom="assets/img/kagatify/07-case-step-1.webp" data-scroll="1125 / 3196" data-title="Case Registration · Step 1" data-alt="Case Registration step 1 with Category I, II, and III bite severity options"><img src="assets/img/kagatify/07-case-step-1-top.webp" alt="Case Registration step 1 with Category I, II, and III bite severity options" width="600" height="1299" loading="lazy" decoding="async"></button>
+                <figcaption><span class="num">07</span><b>Case Registration · Step 1</b><span>Pick the bite category, from low risk to high risk.</span></figcaption>
+              </figure>
+              <figure class="screen">
+                <button type="button" class="screen-btn" data-zoom="assets/img/kagatify/08-case-step-2.webp" data-scroll="1125 / 4134" data-title="Case Registration · Step 2" data-alt="Case Registration step 2 with date and time, type of animal, vaccination status, and wound location"><img src="assets/img/kagatify/08-case-step-2-top.webp" alt="Case Registration step 2 with date and time, type of animal, vaccination status, and wound location" width="600" height="1299" loading="lazy" decoding="async"></button>
+                <figcaption><span class="num">08</span><b>Case Registration · Step 2</b><span>When it happened, the animal, and where the wound is.</span></figcaption>
+              </figure>
+              <figure class="screen">
+                <button type="button" class="screen-btn" data-zoom="assets/img/kagatify/09-treatment-plan.webp" data-scroll="1125 / 4512" data-title="Treatment Plan" data-alt="Treatment Plan screen with a five-dose vaccination timeline and the estimated cost"><img src="assets/img/kagatify/09-treatment-plan-top.webp" alt="Treatment Plan screen with a five-dose vaccination timeline and the estimated cost" width="600" height="1299" loading="lazy" decoding="async"></button>
+                <figcaption><span class="num">09</span><b>Treatment Plan</b><span>A five-dose anti-rabies schedule over 28 days, with the cost.</span></figcaption>
+              </figure>
+              <figure class="screen">
+                <button type="button" class="screen-btn" data-zoom="assets/img/kagatify/10-qr-ticket.webp" data-scroll="1125 / 3579" data-title="QR Ticket" data-alt="Booking confirmed screen with a vaccination ticket and a QR code"><img src="assets/img/kagatify/10-qr-ticket-top.webp" alt="Booking confirmed screen with a vaccination ticket and a QR code" width="600" height="1299" loading="lazy" decoding="async"></button>
+                <figcaption><span class="num">10</span><b>QR Ticket</b><span>The booking is confirmed, with a QR code to show at the clinic.</span></figcaption>
+              </figure>
+              <figure class="screen">
+                <button type="button" class="screen-btn" data-zoom="assets/img/kagatify/11-schedule.webp" data-scroll="1125 / 3594" data-tabbar="assets/img/kagatify/tabbar-schedule.webp" data-title="Schedule" data-alt="Schedule screen with treatment progress, a dose timeline, and clinic information"><img src="assets/img/kagatify/11-schedule-top.webp" alt="Schedule screen with treatment progress, a dose timeline, and clinic information" width="600" height="1299" loading="lazy" decoding="async"></button>
+                <figcaption><span class="num">11</span><b>Schedule</b><span>Doses done, the next dose, and the clinic's details.</span></figcaption>
+              </figure>
+              <figure class="screen">
+                <button type="button" class="screen-btn" data-zoom="assets/img/kagatify/12-learning-hub.webp" data-scroll="1125 / 7140" data-title="Learning Hub" data-alt="Learning Hub screen with first aid tips, myths vs facts, an ask a question box, and frequently asked questions"><img src="assets/img/kagatify/12-learning-hub-top.webp" alt="Learning Hub screen with first aid tips, myths vs facts, an ask a question box, and frequently asked questions" width="600" height="1299" loading="lazy" decoding="async"></button>
+                <figcaption><span class="num">12</span><b>Learning Hub</b><span>First aid tips, myths vs facts, and common questions about rabies.</span></figcaption>
+              </figure>
+              <figure class="screen">
+                <button type="button" class="screen-btn" data-zoom="assets/img/kagatify/13-records.webp" data-scroll="1125 / 3873" data-tabbar="assets/img/kagatify/tabbar-records.webp" data-title="Medical Records" data-alt="Medical Records screen with the active case, past cases, and documents"><img src="assets/img/kagatify/13-records-top.webp" alt="Medical Records screen with the active case, past cases, and documents" width="600" height="1299" loading="lazy" decoding="async"></button>
+                <figcaption><span class="num">13</span><b>Medical Records</b><span>Active and past cases, plus documents and files.</span></figcaption>
+              </figure>
+              <figure class="screen">
+                <button type="button" class="screen-btn" data-zoom="assets/img/kagatify/14-symptom-log.webp" data-scroll="1125 / 4623" data-title="Symptom Log" data-alt="Symptom Log screen with symptom checkboxes, a pain level, animal status, and a wound photo upload"><img src="assets/img/kagatify/14-symptom-log-top.webp" alt="Symptom Log screen with symptom checkboxes, a pain level, animal status, and a wound photo upload" width="600" height="1299" loading="lazy" decoding="async"></button>
+                <figcaption><span class="num">14</span><b>Symptom Log</b><span>Daily symptoms, the animal's condition, and a photo of the wound.</span></figcaption>
+              </figure>
+              <figure class="screen">
+                <button type="button" class="screen-btn" data-zoom="assets/img/kagatify/15-profile.webp" data-scroll="1074 / 7870" data-tabbar="assets/img/kagatify/tabbar-profile.webp" data-title="Profile" data-alt="Profile screen with the current treatment, personal information, contact information, emergency contact, medical background, and account settings"><img src="assets/img/kagatify/15-profile-top.webp" alt="Profile screen with the current treatment, personal information, contact information, emergency contact, medical background, and account settings" width="600" height="1299" loading="lazy" decoding="async"></button>
+                <figcaption><span class="num">15</span><b>Profile</b><span>The current treatment, personal and contact details, emergency contact, medical background, and account settings.</span></figcaption>
+              </figure>
+            </div>
         </section>
         <section class="proj-section" id="features" aria-labelledby="features-h">
           <h2 id="features-h">What Kagatify does</h2>
           <ul class="feat-list"><li><b>Find a clinic</b><span>Locates the nearest animal bite center using GPS.</span></li><li><b>Book a visit</b><span>Books an appointment at the clinic right in the app.</span></li><li><b>Report a bite</b><span>Registers the bite with a severity check, from Category I to III.</span></li><li><b>Vaccine schedule</b><span>Builds a personal anti-rabies vaccine schedule based on WHO guidelines.</span></li><li><b>Dose tracking</b><span>Tracks each vaccine dose and the next appointment.</span></li><li><b>Symptom log</b><span>Logs daily symptoms after the bite.</span></li><li><b>Records</b><span>Keeps medical records and vaccination certificates in one place.</span></li><li><b>Learning Hub</b><span>Teaches users about rabies and how to prevent it.</span></li></ul>
+        </section>
+        <section class="proj-section" id="palette" aria-labelledby="palette-h">
+          <h2 id="palette-h">Colors</h2>
+          <ul class="swatches"><li><span class="sw" style="background:#0A1D4E"></span><b>Navy</b><code>#0A1D4E</code><span>Headers, headings, and main text</span></li><li><span class="sw" style="background:#1A4FBB"></span><b>Royal blue</b><code>#1A4FBB</code><span>Main buttons, links, and the active tab</span></li><li><span class="sw" style="background:#E9322B"></span><b>Emergency red</b><code>#E9322B</code><span>Emergency help and alerts</span></li><li><span class="sw" style="background:#FD5A56"></span><b>Coral</b><code>#FD5A56</code><span>“fy” in the Kagatify logo</span></li><li><span class="sw" style="background:#22C55E"></span><b>Green</b><code>#22C55E</code><span>Completed doses and success states</span></li><li><span class="sw" style="background:#F59E0B"></span><b>Amber</b><code>#F59E0B</code><span>Warnings and reminders</span></li><li><span class="sw" style="background:#606D8B"></span><b>Slate</b><code>#606D8B</code><span>Secondary text</span></li><li><span class="sw" style="background:#EBF2FF"></span><b>Light blue</b><code>#EBF2FF</code><span>Icon tiles, cards, and selected items</span></li><li><span class="sw" style="background:#F4F7FF"></span><b>Background</b><code>#F4F7FF</code><span>Screen backgrounds</span></li></ul><p class="legend">Sampled from the exported screens.</p>
         </section>
         <section class="proj-section" id="testing" aria-labelledby="testing-h">
           <h2 id="testing-h">How we tested it</h2>
@@ -161,7 +232,26 @@
   <a href="about.html"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20c.9-3.8 3.9-6 7.5-6s6.6 2.2 7.5 6" stroke-linecap="round"/></svg></span><span class="tl">About</span></a>
   <a href="contact.html"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4.5 7 7.5 6 7.5-6" stroke-linejoin="round"/></svg></span><span class="tl">Contact</span></a>
 </nav>
-
+<dialog class="lightbox" id="lightbox" aria-labelledby="lb-title">
+  <div class="lb-inner">
+    <div class="lb-top">
+      <p id="lb-title">Certificate</p>
+      <div class="lb-actions">
+        <button class="lb-nav" type="button" id="lb-prev" aria-label="Previous" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m15 18-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button class="lb-nav" type="button" id="lb-next" aria-label="Next" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 18 6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button class="lb-nav lb-full" type="button" id="lb-full" aria-label="Full screen" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path class="fs-in" d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="fs-out" d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button class="lb-close" type="button" id="lb-close">Close</button>
+      </div>
+    </div>
+    <img id="lb-img" src="data:," alt="">
+    <div class="lb-phone" id="lb-phone" hidden>
+      <div class="lb-scroller" id="lb-scroller" tabindex="0" aria-label="Screen. Scroll to see all of it."><img id="lb-long" src="data:," alt=""></div>
+      <img class="lb-bar" id="lb-bar" src="data:," alt="" hidden>
+      <span class="lb-cue" id="lb-cue" aria-hidden="true">Scroll ↓</span>
+    </div>
+    <p class="lb-hint">Turn your phone sideways for a bigger view</p>
+  </div>
+</dialog>
 <script src="js/main.js"></script>
 </body>
 </html>
