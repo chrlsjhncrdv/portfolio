@@ -626,7 +626,7 @@ dialog.lightbox[open]::backdrop { animation: fade-in .3s ease both; }
 .pcard-soon { border: 1.5px dashed #CBD5E1; border-radius: var(--r); display: grid; place-items: center; min-height: 200px; background: repeating-linear-gradient(135deg, var(--paper) 0 12px, #FAFAFA 12px 13px); }
 .pgrid.filtered .pcard-soon { display: none; }
 @media (max-width: 960px) { .pgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 600px) { .pgrid { grid-template-columns: 1fr; } .search { flex-basis: 100%; } }
+@media (max-width: 600px) { .search { flex-basis: 100%; } }   /* phones keep 2 cards per row (see the phone section) */
 
 /* ---------- Parts tabs (mobile app / admin app) ---------- */
 .parts-tabs { border: 1px solid var(--line); border-radius: var(--r-lg); overflow: hidden; }
@@ -960,7 +960,7 @@ main:has(> .contact-page) { display: flex; flex-direction: column; }
   .cta-band h2 { font-size: 1.6rem; }
   .cta-band .btn { width: 100%; justify-content: center; }
 
-  /* ---- Work: search on top, one swipeable row of filters, compact list cards ---- */
+  /* ---- Work: search on top, one swipeable row of filters ---- */
   .work-tools { gap: .7rem; }
   .search { order: -1; flex: 1 1 100%; padding: .1rem 1rem; }
   .search input { font-size: 16px; padding: .8rem 0; }  /* 16px stops iOS from zooming in on focus */
@@ -969,20 +969,23 @@ main:has(> .contact-page) { display: flex; flex-direction: column; }
   .work-tools .filters::-webkit-scrollbar { display: none; }
   .filter { flex: none; padding: .62rem .9rem; }
   .result-count { margin-bottom: .75rem; }
-  .pgrid { gap: .75rem; }
-  .pcard { grid-template-columns: 108px minmax(0, 1fr); grid-template-rows: auto auto; }
-  .pcard-cover { grid-column: 1; grid-row: 1 / span 2; aspect-ratio: auto; min-height: 132px; border-bottom: 0; border-right: 1px solid var(--line); }
-  .pcard-badge { display: none; }
-  .pcard-body { grid-column: 2; padding: .8rem .9rem .3rem; gap: .2rem; }
-  .pcard-body .tag { font-size: .66rem; }
-  .ph { display: inline; }
-  .pcard-body h3 { font-size: 1.1rem; }
-  .pcard-body p { font-size: .84rem; line-height: 1.45; }
-  .parts { margin-top: .2rem; }
-  .part { font-size: .66rem; padding: .15rem .4rem; }
-  .pcard-foot { grid-column: 2; padding: .35rem .9rem .8rem; font-size: .68rem; }
-  .pcard-foot .go { display: none; }
-  .pcard-soon { min-height: 84px; }
+  /* project cards: the same card as on a computer (picture on top, badge, View), two per row, scaled down */
+  .pgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
+  .pcard { grid-template-columns: minmax(0, 1fr); }   /* long text wraps inside the narrow card instead of widening it */
+  .pcard-cover { min-height: 0; }                       /* keep the picture 16:10 at this small size */
+  .pcard-badge { left: .45rem; top: .45rem; font-size: .6rem; padding: .28rem .42rem; border-radius: 5px; }
+  .pcard-body { padding: .65rem .7rem .2rem; gap: .2rem; }
+  .pcard-body .tag { font-size: .62rem; }
+  .pcard-body h3 { font-size: 1rem; line-height: 1.2; }
+  .pcard-body p { font-size: .76rem; line-height: 1.4; -webkit-line-clamp: 3; }
+  .parts { gap: .25rem; margin-top: .25rem; }
+  .part { font-size: .6rem; padding: .12rem .35rem; }
+  .pcard-foot { padding: .5rem .7rem .7rem; font-size: .62rem; gap: .35rem; }
+  .pcard-foot > span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .pcard-foot .go { font-size: .78rem; gap: .15rem; }
+  .pcard-foot .go svg { width: 13px; height: 13px; }
+  .pcard-soon { min-height: 0; }
+  .pcard-soon .soon { font-size: .58rem; text-align: center; margin: 0 .5rem; }
 
   /* ---- Credentials: whole row opens the certificate ---- */
   .award-body { padding: 1.1rem 1.15rem 1.25rem; }
